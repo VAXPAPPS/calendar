@@ -1,0 +1,321 @@
+# Calendar — Greek Translation (el_GR)
+msgid ""
+msgstr ""
+"Project-Id-Version: calendar 0.1.0\n"
+"Language: el_GR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window / Global Menu
+msgid "Calendar"
+msgstr "Ημερολόγιο"
+
+msgid "New Event..."
+msgstr "Νέο συμβάν..."
+
+msgid "Go to Today"
+msgstr "Μετάβαση στο σήμερα"
+
+msgid "Quit"
+msgstr "Έξοδος"
+
+msgid "View"
+msgstr "Προβολή"
+
+msgid "By Day"
+msgstr "Ανά ημέρα"
+
+msgid "By Week"
+msgstr "Ανά εβδομάδα"
+
+msgid "By Month"
+msgstr "Ανά μήνα"
+
+msgid "By Year"
+msgstr "Ανά έτος"
+
+msgid "Previous"
+msgstr "Προηγ."
+
+msgid "Next"
+msgstr "Επόμ."
+
+msgid "Show Sidebar"
+msgstr "Εμφάνιση πλευρικής στήλης"
+
+msgid "Theme: System"
+msgstr "Θέμα: Σύστημα"
+
+msgid "Theme: Light"
+msgstr "Θέμα: Φωτεινό"
+
+msgid "Theme: Dark"
+msgstr "Θέμα: Σκοτεινό"
+
+msgid "Theme: Live Monet"
+msgstr "Θέμα: Ζωντανό Monet"
+
+# Header & View Switcher
+msgid "Today"
+msgstr "Σήμερα"
+
+msgid "Day"
+msgstr "Ημέρα"
+
+msgid "Week"
+msgstr "Εβδομάδα"
+
+msgid "Month"
+msgstr "Μήνας"
+
+msgid "Year"
+msgstr "Έτος"
+
+msgid "+ Event"
+msgstr "+ Συμβάν"
+
+# Sidebar & Views
+msgid "Calendars"
+msgstr "Ημερολόγια"
+
+msgid "Upcoming"
+msgstr "Προσεχή"
+
+msgid "No upcoming events"
+msgstr "Κανένα προσεχές συμβάν"
+
+msgid "All Day"
+msgstr "Ολοήμερο"
+
+msgid "+{count} more"
+msgstr "+{count} ακόμη"
+
+msgid "No events scheduled"
+msgstr "Δεν υπάρχουν προγραμματισμένα συμβάντα"
+
+msgid "Click \"+ Event\" in the header to schedule something for this day."
+msgstr "Κάντε κλικ στο \"+ Συμβάν\" στην κεφαλίδα για να προγραμματίσετε κάτι για αυτήν την ημέρα."
+
+msgid "Edit"
+msgstr "Επεξεργασία"
+
+msgid "Delete"
+msgstr "Διαγραφή"
+
+# Event Dialogs
+msgid "No notes added for this event."
+msgstr "Δεν έχουν προστεθεί σημειώσεις για αυτό το συμβάν."
+
+msgid "Close"
+msgstr "Κλείσιμο"
+
+msgid "Notes"
+msgstr "Σημειώσεις"
+
+msgid "Event title (e.g. Team Standup)"
+msgstr "Τίτλος συμβάντος (π.χ. Συνάντηση ομάδας)"
+
+msgid "Notes, agenda, or details..."
+msgstr "Σημειώσεις, ημερήσια διάταξη ή λεπτομέρειες..."
+
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+msgid "Save Changes"
+msgstr "Αποθήκευση αλλαγών"
+
+msgid "Add Event"
+msgstr "Προσθήκη συμβάντος"
+
+msgid "New Event"
+msgstr "Νέο συμβάν"
+
+msgid "Edit Event"
+msgstr "Επεξεργασία συμβάντος"
+
+msgid "Time"
+msgstr "Ώρα"
+
+# Date & Time Formats
+msgid "{start_month} {start_day} – {end_month} {end_day}, {year}"
+msgstr "{start_day} {start_month} – {end_day} {end_month} {year}"
+
+msgid "{weekday}, {month} {day}, {year}"
+msgstr "{weekday}, {day} {month} {year}"
+
+msgid "{month} {year}"
+msgstr "{month} {year}"
+
+msgid "{month} {day} · {time}"
+msgstr "{day} {month} · {time}"
+
+msgid "{time} · {category}"
+msgstr "{time} · {category}"
+
+msgid "AM"
+msgstr "π.μ."
+
+msgid "PM"
+msgstr "μ.μ."
+
+# Categories
+msgid "Personal"
+msgstr "Προσωπικά"
+
+msgid "Work"
+msgstr "Εργασία"
+
+msgid "Family"
+msgstr "Οικογένεια"
+
+msgid "Health"
+msgstr "Υγεία"
+
+msgid "Other"
+msgstr "Άλλα"
+
+# Months (Full)
+msgid "January"
+msgstr "Ιανουάριος"
+
+msgid "February"
+msgstr "Φεβρουάριος"
+
+msgid "March"
+msgstr "Μάρτιος"
+
+msgid "April"
+msgstr "Απρίλιος"
+
+msgid "May"
+msgstr "Μάιος"
+
+msgid "June"
+msgstr "Ιούνιος"
+
+msgid "July"
+msgstr "Ιούλιος"
+
+msgid "August"
+msgstr "Αύγουστος"
+
+msgid "September"
+msgstr "Σεπτέμβριος"
+
+msgid "October"
+msgstr "Οκτώβριος"
+
+msgid "November"
+msgstr "Νοέμβριος"
+
+msgid "December"
+msgstr "Δεκέμβριος"
+
+# Months (Short)
+msgid "Jan"
+msgstr "Ιαν"
+
+msgid "Feb"
+msgstr "Φεβ"
+
+msgid "Mar"
+msgstr "Μαρ"
+
+msgid "Apr"
+msgstr "Απρ"
+
+msgid "Jun"
+msgstr "Ιουν"
+
+msgid "Jul"
+msgstr "Ιουλ"
+
+msgid "Aug"
+msgstr "Αυγ"
+
+msgid "Sep"
+msgstr "Σεπ"
+
+msgid "Oct"
+msgstr "Οκτ"
+
+msgid "Nov"
+msgstr "Νοε"
+
+msgid "Dec"
+msgstr "Δεκ"
+
+# Weekdays (Full)
+msgid "Sunday"
+msgstr "Κυριακή"
+
+msgid "Monday"
+msgstr "Δευτέρα"
+
+msgid "Tuesday"
+msgstr "Τρίτη"
+
+msgid "Wednesday"
+msgstr "Τετάρτη"
+
+msgid "Thursday"
+msgstr "Πέμπτη"
+
+msgid "Friday"
+msgstr "Παρασκευή"
+
+msgid "Saturday"
+msgstr "Σάββατο"
+
+# Weekdays (Short)
+msgid "Sun"
+msgstr "Κυρ"
+
+msgid "Mon"
+msgstr "Δευ"
+
+msgid "Tue"
+msgstr "Τρί"
+
+msgid "Wed"
+msgstr "Τετ"
+
+msgid "Thu"
+msgstr "Πέμ"
+
+msgid "Fri"
+msgstr "Παρ"
+
+msgid "Sat"
+msgstr "Σάβ"
+
+# Weekdays (Single-Letter Initials for Mini-Month)
+msgctxt "dow_sun"
+msgid "S"
+msgstr "Κ"
+
+msgctxt "dow_mon"
+msgid "M"
+msgstr "Δ"
+
+msgctxt "dow_tue"
+msgid "T"
+msgstr "Τ"
+
+msgctxt "dow_wed"
+msgid "W"
+msgstr "Τ"
+
+msgctxt "dow_thu"
+msgid "T"
+msgstr "Π"
+
+msgctxt "dow_fri"
+msgid "F"
+msgstr "Π"
+
+msgctxt "dow_sat"
+msgid "S"
+msgstr "Σ"

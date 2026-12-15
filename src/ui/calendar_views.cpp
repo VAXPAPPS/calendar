@@ -3,6 +3,7 @@
 
 #include "ui/calendar_views.hpp"
 #include "ui/controls.hpp"
+#include "core/i18n.hpp"
 
 #include <algorithm>
 #include <cmath>
@@ -13,6 +14,21 @@ namespace cal::ui {
 
 using namespace enki;
 
+namespace {
+
+WidgetPtr makeDirText(std::string s, TextStyle st, TextDirection dir) {
+    auto w = text(std::move(s), std::move(st));
+    w->text_direction = dir;
+    return w;
+}
+
+std::vector<WidgetPtr> maybeMirror(std::vector<WidgetPtr> items, bool rtl) {
+    if (rtl) std::reverse(items.begin(), items.end());
+    return items;
+}
+
+} // namespace
+
 WidgetPtr buildMiniMonth(const std::shared_ptr<cal::CalendarCubit>& cubit,
                          int year, int month,
                          const cal::CalendarState& st,
@@ -20,24 +36,25 @@ WidgetPtr buildMiniMonth(const std::shared_ptr<cal::CalendarCubit>& cubit,
                          float cell_sz, bool interactive_days) {
     const Color today_badge = (theme.mode == ThemeMode::Live) ? theme.accent : 0xFFFF3B30;
     const Color today_fg    = (theme.mode == ThemeMode::Live) ? theme.on_accent : 0xFFFFFFFF;
+    const bool rtl          = cal::i18n::is_rtl();
+    const TextDirection dir = cal::i18n::text_direction();
 
-    static constexpr const char* kDow[7] = {"S", "M", "T", "W", "T", "F", "S"};
     std::vector<WidgetPtr> dow_cells;
     for (int i = 0; i < 7; ++i) {
         dow_cells.push_back(container(ContainerProps{
             .align = Alignment::Center,
             .width = cell_sz,
             .height = cell_sz * 0.75f,
-            .child = text(kDow[i], TextStyle{
+            .child = makeDirText(cal::shortWeekdayInitial(i), TextStyle{
                 .color = theme.disabled_text,
                 .font_size = std::max(9.5f, cell_sz * 0.36f),
                 .font_weight = FontWeight::SemiBold,
-            }),
+            }, dir),
         }));
     }
 
     std::vector<WidgetPtr> rows_col;
-    rows_col.push_back(row(RowProps{.justify_content = Justify::SpaceBetween, .children = std::move(dow_cells)}));
+    rows_col.push_back(row(RowProps{.justify_content = Justify::SpaceBetween, .children = maybeMirror(std::move(dow_cells), rtl)}));
 
     const int first_dow = cal::dayOfWeek(cal::Date{year, month, 1});
     const int dim       = cal::daysInMonth(year, month);
@@ -86,7 +103,7 @@ WidgetPtr buildMiniMonth(const std::shared_ptr<cal::CalendarCubit>& cubit,
                 }
             }
         }
-        rows_col.push_back(row(RowProps{.justify_content = Justify::SpaceBetween, .children = std::move(cells)}));
+        rows_col.push_back(row(RowProps{.justify_content = Justify::SpaceBetween, .children = maybeMirror(std::move(cells), rtl)}));
     }
 
     return column(ColumnProps{
@@ -99,32 +116,37 @@ WidgetPtr buildMiniMonth(const std::shared_ptr<cal::CalendarCubit>& cubit,
 WidgetPtr buildSidebar(const std::shared_ptr<cal::CalendarCubit>& cubit,
                        const cal::CalendarState& st,
                        const ThemeData& theme, float width) {
+    const bool rtl          = cal::i18n::is_rtl();
+    const TextDirection dir = cal::i18n::text_direction();
+
     auto mini_header = row(RowProps{
         .justify_content = Justify::SpaceBetween,
         .align_items = Align::Center,
         .width = StyleValue::percent(100.0f),
-        .children = {
-            text(std::string(cal::shortMonthName(st.display_month)) + " " + std::to_string(st.display_year),
-                 TextStyle{.color = theme.text, .font_size = 13.5f, .font_weight = FontWeight::SemiBold}),
+        .children = maybeMirror({
+            makeDirText(cal::i18n::tr("{month} {year}", {
+                {"month", cal::shortMonthName(st.display_month)},
+                {"year",  std::to_string(st.display_year)},
+            }), TextStyle{.color = theme.text, .font_size = 13.5f, .font_weight = FontWeight::SemiBold}, dir),
             row(RowProps{
                 .gap = 2.0f,
                 .children = {
-                    makeHeaderPill("<", false, theme, [cubit]() { cubit->goPrev(); }, 6.0f),
-                    makeHeaderPill(">", false, theme, [cubit]() { cubit->goNext(); }, 6.0f),
+                    makeHeaderPill("<", false, theme, [cubit, rtl]() { rtl ? cubit->goNext() : cubit->goPrev(); }, 6.0f),
+                    makeHeaderPill(">", false, theme, [cubit, rtl]() { rtl ? cubit->goPrev() : cubit->goNext(); }, 6.0f),
                 }
             }),
-        }
+        }, rtl)
     });
 
     const float mini_cell = std::floor((width - 28.0f) / 7.0f);
     auto mini_month = buildMiniMonth(cubit, st.display_year, st.display_month, st, theme, mini_cell, true);
 
     std::vector<WidgetPtr> cat_rows;
-    cat_rows.push_back(text("Calendars", TextStyle{
+    cat_rows.push_back(makeDirText(cal::i18n::tr("Calendars"), TextStyle{
         .color = theme.disabled_text,
         .font_size = 11.5f,
         .font_weight = FontWeight::SemiBold,
-    }));
+    }, dir));
     for (int i = 0; i < 4; ++i) {
         auto cat = static_cast<cal::Category>(i);
         bool vis = st.category_visible[static_cast<size_t>(i)];
@@ -132,11 +154,14 @@ WidgetPtr buildSidebar(const std::shared_ptr<cal::CalendarCubit>& cubit,
 
         auto item = container(ContainerProps{
             .color = Colors::Transparent,
+            .width = StyleValue::percent(100.0f),
             .padding = StyleInsets::symmetric(4.0f, 4.0f),
             .child = row(RowProps{
+                .justify_content = rtl ? Justify::End : Justify::Start,
                 .align_items = Align::Center,
                 .gap = 8.0f,
-                .children = {
+                .width = StyleValue::percent(100.0f),
+                .children = maybeMirror({
                     container(ContainerProps{
                         .color = vis ? cc : Colors::Transparent,
                         .border_radius = BorderRadius::circular(5.0f),
@@ -144,35 +169,37 @@ WidgetPtr buildSidebar(const std::shared_ptr<cal::CalendarCubit>& cubit,
                         .width = 12.0f,
                         .height = 12.0f,
                     }),
-                    text(std::string(cal::categoryName(cat)), TextStyle{
+                    makeDirText(cal::categoryName(cat), TextStyle{
                         .color = vis ? theme.text : theme.disabled_text,
                         .font_size = 13.0f,
                         .font_weight = FontWeight::Medium,
-                    }),
-                }
+                    }, dir),
+                }, rtl)
             })
         });
         cat_rows.push_back(makeClickBox(item, [cubit, cat]() { cubit->toggleCategory(cat); }));
     }
 
     std::vector<WidgetPtr> up_rows;
-    up_rows.push_back(text("Upcoming", TextStyle{
+    up_rows.push_back(makeDirText(cal::i18n::tr("Upcoming"), TextStyle{
         .color = theme.disabled_text,
         .font_size = 11.5f,
         .font_weight = FontWeight::SemiBold,
-    }));
+    }, dir));
     auto upcoming = cubit->upcomingEvents(5);
     if (upcoming.empty()) {
-        up_rows.push_back(text("No upcoming events", TextStyle{
+        up_rows.push_back(makeDirText(cal::i18n::tr("No upcoming events"), TextStyle{
             .color = theme.disabled_text,
             .font_size = 12.0f,
-        }));
+        }, dir));
     } else {
         for (const auto& ev : upcoming) {
             Color cc = cal::categoryColor(ev.category);
-            std::string meta = std::string(cal::shortMonthName(ev.date.month)) + " " +
-                               std::to_string(ev.date.day) + " · " +
-                               (ev.all_day ? "All Day" : cal::formatTime(ev.start_hour, ev.start_min));
+            std::string meta = cal::i18n::tr("{month} {day} · {time}", {
+                {"month", cal::shortMonthName(ev.date.month)},
+                {"day",   std::to_string(ev.date.day)},
+                {"time",  ev.all_day ? cal::i18n::tr("All Day") : cal::formatTime(ev.start_hour, ev.start_min)},
+            });
             auto card = container(ContainerProps{
                 .color = theme_colors::withAlpha(theme.second_background, theme.is_dark ? 0.45f : 0.72f),
                 .border_radius = BorderRadius::circular(9.0f),
@@ -180,9 +207,11 @@ WidgetPtr buildSidebar(const std::shared_ptr<cal::CalendarCubit>& cubit,
                 .width = StyleValue::percent(100.0f),
                 .padding = StyleInsets::symmetric(7.0f, 9.0f),
                 .child = row(RowProps{
+                    .justify_content = rtl ? Justify::End : Justify::Start,
                     .align_items = Align::Center,
                     .gap = 8.0f,
-                    .children = {
+                    .width = StyleValue::percent(100.0f),
+                    .children = maybeMirror({
                         container(ContainerProps{
                             .color = cc,
                             .border_radius = BorderRadius::circular(2.0f),
@@ -190,14 +219,14 @@ WidgetPtr buildSidebar(const std::shared_ptr<cal::CalendarCubit>& cubit,
                             .height = 28.0f,
                         }),
                         column(ColumnProps{
-                            .align_items = Align::Start,
+                            .align_items = rtl ? Align::End : Align::Start,
                             .gap = 1.0f,
                             .children = {
-                                text(ev.title, TextStyle{.color = theme.text, .font_size = 12.5f, .font_weight = FontWeight::SemiBold}),
-                                text(meta, TextStyle{.color = theme.disabled_text, .font_size = 11.0f}),
+                                makeDirText(ev.title, TextStyle{.color = theme.text, .font_size = 12.5f, .font_weight = FontWeight::SemiBold}, dir),
+                                makeDirText(meta, TextStyle{.color = theme.disabled_text, .font_size = 11.0f}, dir),
                             }
                         }),
-                    }
+                    }, rtl)
                 })
             });
             cal::Date ev_d = ev.date;
@@ -236,6 +265,8 @@ WidgetPtr buildMonthView(const std::shared_ptr<cal::CalendarCubit>& cubit,
                          const ThemeData& theme, float avail_w, float avail_h) {
     const Color today_badge = (theme.mode == ThemeMode::Live) ? theme.accent : 0xFFFF3B30;
     const Color today_fg    = (theme.mode == ThemeMode::Live) ? theme.on_accent : 0xFFFFFFFF;
+    const bool rtl          = cal::i18n::is_rtl();
+    const TextDirection dir = cal::i18n::text_direction();
 
     const float cell_w = std::max(60.0f, std::floor(avail_w / 7.0f));
     const float grid_h = std::max(280.0f, avail_h - 30.0f);
@@ -245,15 +276,15 @@ WidgetPtr buildMonthView(const std::shared_ptr<cal::CalendarCubit>& cubit,
     for (int i = 0; i < 7; ++i) {
         bool weekend = (i == 0 || i == 6);
         dow_headers.push_back(container(ContainerProps{
-            .align = Alignment::CenterRight,
+            .align = rtl ? Alignment::CenterLeft : Alignment::CenterRight,
             .width = cell_w,
             .height = 24.0f,
-            .padding = StyleInsets::only(0.0f, 8.0f, 0.0f, 0.0f),
-            .child = text(std::string(cal::shortWeekdayName(i)), TextStyle{
+            .padding = rtl ? StyleInsets::only(0.0f, 0.0f, 0.0f, 8.0f) : StyleInsets::only(0.0f, 8.0f, 0.0f, 0.0f),
+            .child = makeDirText(cal::shortWeekdayName(i), TextStyle{
                 .color = weekend ? theme_colors::withAlpha(theme.disabled_text, 0.72f) : theme.disabled_text,
                 .font_size = 12.0f,
                 .font_weight = FontWeight::SemiBold,
-            }),
+            }, dir),
         }));
     }
 
@@ -261,7 +292,7 @@ WidgetPtr buildMonthView(const std::shared_ptr<cal::CalendarCubit>& cubit,
     cal::Date cursor = cal::addDays(cal::Date{st.display_year, st.display_month, 1}, -first_dow);
 
     std::vector<WidgetPtr> grid_rows;
-    grid_rows.push_back(row(RowProps{.children = std::move(dow_headers)}));
+    grid_rows.push_back(row(RowProps{.children = maybeMirror(std::move(dow_headers), rtl)}));
 
     for (int r = 0; r < 6; ++r) {
         std::vector<WidgetPtr> row_cells;
@@ -296,7 +327,7 @@ WidgetPtr buildMonthView(const std::shared_ptr<cal::CalendarCubit>& cubit,
 
             std::vector<WidgetPtr> cell_items;
             cell_items.push_back(row(RowProps{
-                .justify_content = Justify::End,
+                .justify_content = rtl ? Justify::Start : Justify::End,
                 .width = StyleValue::percent(100.0f),
                 .children = { day_badge },
             }));
@@ -313,21 +344,23 @@ WidgetPtr buildMonthView(const std::shared_ptr<cal::CalendarCubit>& cubit,
                     .width = StyleValue::percent(100.0f),
                     .padding = StyleInsets::symmetric(2.0f, 5.0f),
                     .child = row(RowProps{
+                        .justify_content = rtl ? Justify::End : Justify::Start,
                         .align_items = Align::Center,
                         .gap = 4.0f,
-                        .children = {
+                        .width = StyleValue::percent(100.0f),
+                        .children = maybeMirror({
                             container(ContainerProps{
                                 .color = cc,
                                 .border_radius = BorderRadius::circular(2.5f),
                                 .width = 5.0f,
                                 .height = 5.0f,
                             }),
-                            text(ev.title, TextStyle{
+                            makeDirText(ev.title, TextStyle{
                                 .color = theme.text,
                                 .font_size = 11.0f,
                                 .font_weight = FontWeight::Medium,
-                            }),
-                        }
+                            }, dir),
+                        }, rtl)
                     })
                 });
                 cell_items.push_back(makeClickBox(ev_pill, [cubit, d, ev_id]() {
@@ -336,10 +369,12 @@ WidgetPtr buildMonthView(const std::shared_ptr<cal::CalendarCubit>& cubit,
                 }));
             }
             if (day_events.size() > max_pills) {
-                cell_items.push_back(text("+" + std::to_string(day_events.size() - max_pills) + " more", TextStyle{
+                cell_items.push_back(makeDirText(cal::i18n::tr("+{count} more", {
+                    {"count", std::to_string(day_events.size() - max_pills)},
+                }), TextStyle{
                     .color = theme.disabled_text,
                     .font_size = 10.5f,
-                }));
+                }, dir));
             }
 
             auto cell = container(ContainerProps{
@@ -364,7 +399,7 @@ WidgetPtr buildMonthView(const std::shared_ptr<cal::CalendarCubit>& cubit,
                 [cubit, d]() { cubit->selectDate(d); cubit->openNewEvent(); }
             ));
         }
-        grid_rows.push_back(row(RowProps{.children = std::move(row_cells)}));
+        grid_rows.push_back(row(RowProps{.children = maybeMirror(std::move(row_cells), rtl)}));
     }
 
     return container(ContainerProps{
@@ -383,6 +418,8 @@ WidgetPtr buildWeekView(const std::shared_ptr<cal::CalendarCubit>& cubit,
                         const ThemeData& theme, float avail_w, float avail_h) {
     const Color today_badge = (theme.mode == ThemeMode::Live) ? theme.accent : 0xFFFF3B30;
     const Color today_fg    = (theme.mode == ThemeMode::Live) ? theme.on_accent : 0xFFFFFFFF;
+    const bool rtl          = cal::i18n::is_rtl();
+    const TextDirection dir = cal::i18n::text_direction();
 
     cal::Date week_start = cal::startOfWeek(st.selected_date);
 
@@ -400,11 +437,11 @@ WidgetPtr buildWeekView(const std::shared_ptr<cal::CalendarCubit>& cubit,
             .gap = 4.0f,
             .padding = StyleInsets::symmetric(8.0f, 0.0f),
             .children = {
-                text(std::string(cal::shortWeekdayName(i)), TextStyle{
+                makeDirText(cal::shortWeekdayName(i), TextStyle{
                     .color = is_today ? today_badge : theme.disabled_text,
                     .font_size = 11.5f,
                     .font_weight = FontWeight::SemiBold,
-                }),
+                }, dir),
                 container(ContainerProps{
                     .color = is_today ? today_badge : (is_sel ? theme_colors::withAlpha(theme.accent, 0.20f) : Colors::Transparent),
                     .border_radius = BorderRadius::circular(15.0f),
@@ -432,15 +469,15 @@ WidgetPtr buildWeekView(const std::shared_ptr<cal::CalendarCubit>& cubit,
                 .width = StyleValue::percent(100.0f),
                 .padding = StyleInsets::all(7.0f),
                 .child = column(ColumnProps{
-                    .align_items = Align::Start,
+                    .align_items = rtl ? Align::End : Align::Start,
                     .gap = 2.0f,
                     .children = {
-                        text(ev.all_day ? "All Day" : cal::formatTime(ev.start_hour, ev.start_min), TextStyle{
+                        makeDirText(ev.all_day ? cal::i18n::tr("All Day") : cal::formatTime(ev.start_hour, ev.start_min), TextStyle{
                             .color = cc, .font_size = 10.5f, .font_weight = FontWeight::SemiBold,
-                        }),
-                        text(ev.title, TextStyle{
+                        }, dir),
+                        makeDirText(ev.title, TextStyle{
                             .color = theme.text, .font_size = 12.0f, .font_weight = FontWeight::Medium,
-                        }),
+                        }, dir),
                     }
                 })
             });
@@ -484,13 +521,15 @@ WidgetPtr buildWeekView(const std::shared_ptr<cal::CalendarCubit>& cubit,
         .clip_content = true,
         .width = StyleValue::percent(100.0f),
         .height = StyleValue::percent(100.0f),
-        .child = row(RowProps{.children = std::move(cols)}),
+        .child = row(RowProps{.children = maybeMirror(std::move(cols), rtl)}),
     });
 }
 
 WidgetPtr buildDayView(const std::shared_ptr<cal::CalendarCubit>& cubit,
                        const cal::CalendarState& st,
                        const ThemeData& theme) {
+    const bool rtl          = cal::i18n::is_rtl();
+    const TextDirection dir = cal::i18n::text_direction();
     const cal::Date d = st.selected_date;
     auto evs = cubit->eventsForDate(d);
 
@@ -507,8 +546,8 @@ WidgetPtr buildDayView(const std::shared_ptr<cal::CalendarCubit>& cubit,
                 .align_items = Align::Center,
                 .gap = 6.0f,
                 .children = {
-                    text("No events scheduled", TextStyle{.color = theme.text, .font_size = 16.0f, .font_weight = FontWeight::SemiBold}),
-                    text("Click \"+ Event\" in the header to schedule something for this day.", TextStyle{.color = theme.disabled_text, .font_size = 13.0f}),
+                    makeDirText(cal::i18n::tr("No events scheduled"), TextStyle{.color = theme.text, .font_size = 16.0f, .font_weight = FontWeight::SemiBold}, dir),
+                    makeDirText(cal::i18n::tr("Click \"+ Event\" in the header to schedule something for this day."), TextStyle{.color = theme.disabled_text, .font_size = 13.0f}, dir),
                 }
             })
         }));
@@ -516,8 +555,10 @@ WidgetPtr buildDayView(const std::shared_ptr<cal::CalendarCubit>& cubit,
         for (const auto& ev : evs) {
             Color cc = cal::categoryColor(ev.category);
             uint64_t ev_id = ev.id;
-            std::string subtitle = (ev.all_day ? "All Day" : cal::formatTime(ev.start_hour, ev.start_min)) +
-                                   " · " + std::string(cal::categoryName(ev.category));
+            std::string subtitle = cal::i18n::tr("{time} · {category}", {
+                {"time",     ev.all_day ? cal::i18n::tr("All Day") : cal::formatTime(ev.start_hour, ev.start_min)},
+                {"category", cal::categoryName(ev.category)},
+            });
             if (!ev.notes.empty()) {
                 subtitle += " · " + ev.notes.substr(0, 60) + (ev.notes.size() > 60 ? "..." : "");
             }
@@ -532,11 +573,11 @@ WidgetPtr buildDayView(const std::shared_ptr<cal::CalendarCubit>& cubit,
                     .justify_content = Justify::SpaceBetween,
                     .align_items = Align::Center,
                     .width = StyleValue::percent(100.0f),
-                    .children = {
+                    .children = maybeMirror({
                         makeClickBox(row(RowProps{
                             .align_items = Align::Center,
                             .gap = 12.0f,
-                            .children = {
+                            .children = maybeMirror({
                                 container(ContainerProps{
                                     .color = cc,
                                     .border_radius = BorderRadius::circular(3.0f),
@@ -544,28 +585,28 @@ WidgetPtr buildDayView(const std::shared_ptr<cal::CalendarCubit>& cubit,
                                     .height = 38.0f,
                                 }),
                                 column(ColumnProps{
-                                    .align_items = Align::Start,
+                                    .align_items = rtl ? Align::End : Align::Start,
                                     .gap = 2.0f,
                                     .children = {
-                                        text(ev.title, TextStyle{.color = theme.text, .font_size = 15.0f, .font_weight = FontWeight::SemiBold}),
-                                        text(subtitle, TextStyle{.color = theme.disabled_text, .font_size = 12.5f}),
+                                        makeDirText(ev.title, TextStyle{.color = theme.text, .font_size = 15.0f, .font_weight = FontWeight::SemiBold}, dir),
+                                        makeDirText(subtitle, TextStyle{.color = theme.disabled_text, .font_size = 12.5f}, dir),
                                     }
                                 }),
-                            }
+                            }, rtl)
                         }), [cubit, ev_id]() { cubit->openEventDetail(ev_id); }),
                         row(RowProps{
                             .align_items = Align::Center,
                             .gap = 6.0f,
-                            .children = {
-                                makeHeaderPill("Edit", false, theme, [cubit, ev_id]() {
+                            .children = maybeMirror({
+                                makeHeaderPill(cal::i18n::tr("Edit"), false, theme, [cubit, ev_id]() {
                                     cubit->openEditEvent(ev_id);
                                 }, 10.0f),
-                                makeHeaderPill("Delete", false, theme, [cubit, ev_id]() {
+                                makeHeaderPill(cal::i18n::tr("Delete"), false, theme, [cubit, ev_id]() {
                                     cubit->deleteEvent(ev_id);
                                 }, 10.0f),
-                            }
+                            }, rtl)
                         }),
-                    }
+                    }, rtl)
                 })
             });
             cards.push_back(card);
@@ -583,6 +624,8 @@ WidgetPtr buildDayView(const std::shared_ptr<cal::CalendarCubit>& cubit,
 WidgetPtr buildYearView(const std::shared_ptr<cal::CalendarCubit>& cubit,
                         const cal::CalendarState& st,
                         const ThemeData& theme, float avail_w) {
+    const bool rtl          = cal::i18n::is_rtl();
+    const TextDirection dir = cal::i18n::text_direction();
     const int cols = (avail_w >= 860.0f) ? 4 : ((avail_w >= 600.0f) ? 3 : 2);
     const float gap = 14.0f;
     const float card_w = std::max(160.0f, std::floor((avail_w - gap * (cols - 1) - 8.0f) / cols));
@@ -604,11 +647,11 @@ WidgetPtr buildYearView(const std::shared_ptr<cal::CalendarCubit>& cubit,
                     .align_items = Align::Stretch,
                     .gap = 6.0f,
                     .children = {
-                        text(std::string(cal::monthName(month_i)), TextStyle{
+                        makeDirText(cal::monthName(month_i), TextStyle{
                             .color = is_cur_m ? theme.accent : theme.text,
                             .font_size = 13.5f,
                             .font_weight = FontWeight::SemiBold,
-                        }),
+                        }, dir),
                         buildMiniMonth(cubit, st.display_year, month_i, st, theme, mini_cell, false),
                     }
                 })
@@ -618,7 +661,7 @@ WidgetPtr buildYearView(const std::shared_ptr<cal::CalendarCubit>& cubit,
                 cubit->setViewMode(cal::ViewMode::Month);
             }));
         }
-        rows_vec.push_back(row(RowProps{.gap = gap, .children = std::move(row_cards)}));
+        rows_vec.push_back(row(RowProps{.gap = gap, .children = maybeMirror(std::move(row_cards), rtl)}));
     }
 
     return scrollView(column(ColumnProps{

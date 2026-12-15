@@ -1,0 +1,321 @@
+# Calendar — Hungarian Translation (hu_HU)
+msgid ""
+msgstr ""
+"Project-Id-Version: calendar 0.1.0\n"
+"Language: hu_HU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window / Global Menu
+msgid "Calendar"
+msgstr "Naptár"
+
+msgid "New Event..."
+msgstr "Új esemény..."
+
+msgid "Go to Today"
+msgstr "Ugrás a mai napra"
+
+msgid "Quit"
+msgstr "Kilépés"
+
+msgid "View"
+msgstr "Nézet"
+
+msgid "By Day"
+msgstr "Nap szerint"
+
+msgid "By Week"
+msgstr "Hét szerint"
+
+msgid "By Month"
+msgstr "Hónap szerint"
+
+msgid "By Year"
+msgstr "Év szerint"
+
+msgid "Previous"
+msgstr "Előző"
+
+msgid "Next"
+msgstr "Következő"
+
+msgid "Show Sidebar"
+msgstr "Oldalsáv megjelenítése"
+
+msgid "Theme: System"
+msgstr "Téma: Rendszer"
+
+msgid "Theme: Light"
+msgstr "Téma: Világos"
+
+msgid "Theme: Dark"
+msgstr "Téma: Sötét"
+
+msgid "Theme: Live Monet"
+msgstr "Téma: Élő Monet"
+
+# Header & View Switcher
+msgid "Today"
+msgstr "Ma"
+
+msgid "Day"
+msgstr "Nap"
+
+msgid "Week"
+msgstr "Hét"
+
+msgid "Month"
+msgstr "Hónap"
+
+msgid "Year"
+msgstr "Év"
+
+msgid "+ Event"
+msgstr "+ Esemény"
+
+# Sidebar & Views
+msgid "Calendars"
+msgstr "Naptárak"
+
+msgid "Upcoming"
+msgstr "Közelgő"
+
+msgid "No upcoming events"
+msgstr "Nincs közelgő esemény"
+
+msgid "All Day"
+msgstr "Egész nap"
+
+msgid "+{count} more"
+msgstr "+{count} további"
+
+msgid "No events scheduled"
+msgstr "Nincs ütemezett esemény"
+
+msgid "Click \"+ Event\" in the header to schedule something for this day."
+msgstr "Kattintson a fejlécben a \"+ Esemény\" gombra, hogy erre a napra eseményt ütemezzen."
+
+msgid "Edit"
+msgstr "Szerkesztés"
+
+msgid "Delete"
+msgstr "Törlés"
+
+# Event Dialogs
+msgid "No notes added for this event."
+msgstr "Ehhez az eseményhez nincs megjegyzés hozzáadva."
+
+msgid "Close"
+msgstr "Bezárás"
+
+msgid "Notes"
+msgstr "Megjegyzések"
+
+msgid "Event title (e.g. Team Standup)"
+msgstr "Esemény címe (pl. Csapatmegbeszélés)"
+
+msgid "Notes, agenda, or details..."
+msgstr "Megjegyzések, napirend vagy részletek..."
+
+msgid "Cancel"
+msgstr "Mégse"
+
+msgid "Save Changes"
+msgstr "Változtatások mentése"
+
+msgid "Add Event"
+msgstr "Esemény hozzáadása"
+
+msgid "New Event"
+msgstr "Új esemény"
+
+msgid "Edit Event"
+msgstr "Esemény szerkesztése"
+
+msgid "Time"
+msgstr "Idő"
+
+# Date & Time Formats
+msgid "{start_month} {start_day} – {end_month} {end_day}, {year}"
+msgstr "{year}. {start_month} {start_day}. – {end_month} {end_day}."
+
+msgid "{weekday}, {month} {day}, {year}"
+msgstr "{year}. {month} {day}., {weekday}"
+
+msgid "{month} {year}"
+msgstr "{year}. {month}"
+
+msgid "{month} {day} · {time}"
+msgstr "{month} {day}. · {time}"
+
+msgid "{time} · {category}"
+msgstr "{time} · {category}"
+
+msgid "AM"
+msgstr "de."
+
+msgid "PM"
+msgstr "du."
+
+# Categories
+msgid "Personal"
+msgstr "Személyes"
+
+msgid "Work"
+msgstr "Munka"
+
+msgid "Family"
+msgstr "Család"
+
+msgid "Health"
+msgstr "Egészség"
+
+msgid "Other"
+msgstr "Egyéb"
+
+# Months (Full)
+msgid "January"
+msgstr "január"
+
+msgid "February"
+msgstr "február"
+
+msgid "March"
+msgstr "március"
+
+msgid "April"
+msgstr "április"
+
+msgid "May"
+msgstr "május"
+
+msgid "June"
+msgstr "június"
+
+msgid "July"
+msgstr "július"
+
+msgid "August"
+msgstr "augusztus"
+
+msgid "September"
+msgstr "szeptember"
+
+msgid "October"
+msgstr "október"
+
+msgid "November"
+msgstr "november"
+
+msgid "December"
+msgstr "december"
+
+# Months (Short)
+msgid "Jan"
+msgstr "jan."
+
+msgid "Feb"
+msgstr "febr."
+
+msgid "Mar"
+msgstr "márc."
+
+msgid "Apr"
+msgstr "ápr."
+
+msgid "Jun"
+msgstr "jún."
+
+msgid "Jul"
+msgstr "júl."
+
+msgid "Aug"
+msgstr "aug."
+
+msgid "Sep"
+msgstr "szept."
+
+msgid "Oct"
+msgstr "okt."
+
+msgid "Nov"
+msgstr "nov."
+
+msgid "Dec"
+msgstr "dec."
+
+# Weekdays (Full)
+msgid "Sunday"
+msgstr "vasárnap"
+
+msgid "Monday"
+msgstr "hétfő"
+
+msgid "Tuesday"
+msgstr "kedd"
+
+msgid "Wednesday"
+msgstr "szerda"
+
+msgid "Thursday"
+msgstr "csütörtök"
+
+msgid "Friday"
+msgstr "péntek"
+
+msgid "Saturday"
+msgstr "szombat"
+
+# Weekdays (Short)
+msgid "Sun"
+msgstr "V"
+
+msgid "Mon"
+msgstr "H"
+
+msgid "Tue"
+msgstr "K"
+
+msgid "Wed"
+msgstr "Sze"
+
+msgid "Thu"
+msgstr "Cs"
+
+msgid "Fri"
+msgstr "P"
+
+msgid "Sat"
+msgstr "Szo"
+
+# Weekdays (Single-Letter Initials for Mini-Month)
+msgctxt "dow_sun"
+msgid "S"
+msgstr "V"
+
+msgctxt "dow_mon"
+msgid "M"
+msgstr "H"
+
+msgctxt "dow_tue"
+msgid "T"
+msgstr "K"
+
+msgctxt "dow_wed"
+msgid "W"
+msgstr "Sz"
+
+msgctxt "dow_thu"
+msgid "T"
+msgstr "Cs"
+
+msgctxt "dow_fri"
+msgid "F"
+msgstr "P"
+
+msgctxt "dow_sat"
+msgid "S"
+msgstr "Sz"

@@ -1,0 +1,321 @@
+# Calendar — Traditional Chinese Translation (zh_TW)
+msgid ""
+msgstr ""
+"Project-Id-Version: calendar 0.1.0\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# Application & Window / Global Menu
+msgid "Calendar"
+msgstr "行事曆"
+
+msgid "New Event..."
+msgstr "新增活動..."
+
+msgid "Go to Today"
+msgstr "前往今天"
+
+msgid "Quit"
+msgstr "結束"
+
+msgid "View"
+msgstr "檢視"
+
+msgid "By Day"
+msgstr "按日"
+
+msgid "By Week"
+msgstr "按週"
+
+msgid "By Month"
+msgstr "按月"
+
+msgid "By Year"
+msgstr "按年"
+
+msgid "Previous"
+msgstr "上一個"
+
+msgid "Next"
+msgstr "下一個"
+
+msgid "Show Sidebar"
+msgstr "顯示側邊欄"
+
+msgid "Theme: System"
+msgstr "主題: 系統"
+
+msgid "Theme: Light"
+msgstr "主題: 淺色"
+
+msgid "Theme: Dark"
+msgstr "主題: 深色"
+
+msgid "Theme: Live Monet"
+msgstr "主題: 動態 Monet"
+
+# Header & View Switcher
+msgid "Today"
+msgstr "今天"
+
+msgid "Day"
+msgstr "日"
+
+msgid "Week"
+msgstr "週"
+
+msgid "Month"
+msgstr "月"
+
+msgid "Year"
+msgstr "年"
+
+msgid "+ Event"
+msgstr "+ 活動"
+
+# Sidebar & Views
+msgid "Calendars"
+msgstr "行事曆"
+
+msgid "Upcoming"
+msgstr "即將到來"
+
+msgid "No upcoming events"
+msgstr "沒有即將到來的活動"
+
+msgid "All Day"
+msgstr "全天"
+
+msgid "+{count} more"
+msgstr "還有 {count} 項"
+
+msgid "No events scheduled"
+msgstr "尚無排定活動"
+
+msgid "Click \"+ Event\" in the header to schedule something for this day."
+msgstr "點擊標頭中的「+ 活動」為這一天安排活動。"
+
+msgid "Edit"
+msgstr "編輯"
+
+msgid "Delete"
+msgstr "刪除"
+
+# Event Dialogs
+msgid "No notes added for this event."
+msgstr "此活動尚未新增備註。"
+
+msgid "Close"
+msgstr "關閉"
+
+msgid "Notes"
+msgstr "備註"
+
+msgid "Event title (e.g. Team Standup)"
+msgstr "活動標題（例如：團隊站立會議）"
+
+msgid "Notes, agenda, or details..."
+msgstr "備註、議程或詳細資訊..."
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Save Changes"
+msgstr "儲存變更"
+
+msgid "Add Event"
+msgstr "新增活動"
+
+msgid "New Event"
+msgstr "新增活動"
+
+msgid "Edit Event"
+msgstr "編輯活動"
+
+msgid "Time"
+msgstr "時間"
+
+# Date & Time Formats
+msgid "{start_month} {start_day} – {end_month} {end_day}, {year}"
+msgstr "{year}年{start_month}{start_day}日 – {end_month}{end_day}日"
+
+msgid "{weekday}, {month} {day}, {year}"
+msgstr "{year}年{month}{day}日 {weekday}"
+
+msgid "{month} {year}"
+msgstr "{year}年{month}"
+
+msgid "{month} {day} · {time}"
+msgstr "{month}{day}日 · {time}"
+
+msgid "{time} · {category}"
+msgstr "{time} · {category}"
+
+msgid "AM"
+msgstr "上午"
+
+msgid "PM"
+msgstr "下午"
+
+# Categories
+msgid "Personal"
+msgstr "個人"
+
+msgid "Work"
+msgstr "工作"
+
+msgid "Family"
+msgstr "家庭"
+
+msgid "Health"
+msgstr "健康"
+
+msgid "Other"
+msgstr "其他"
+
+# Months (Full)
+msgid "January"
+msgstr "一月"
+
+msgid "February"
+msgstr "二月"
+
+msgid "March"
+msgstr "三月"
+
+msgid "April"
+msgstr "四月"
+
+msgid "May"
+msgstr "五月"
+
+msgid "June"
+msgstr "六月"
+
+msgid "July"
+msgstr "七月"
+
+msgid "August"
+msgstr "八月"
+
+msgid "September"
+msgstr "九月"
+
+msgid "October"
+msgstr "十月"
+
+msgid "November"
+msgstr "十一月"
+
+msgid "December"
+msgstr "十二月"
+
+# Months (Short)
+msgid "Jan"
+msgstr "1月"
+
+msgid "Feb"
+msgstr "2月"
+
+msgid "Mar"
+msgstr "3月"
+
+msgid "Apr"
+msgstr "4月"
+
+msgid "Jun"
+msgstr "6月"
+
+msgid "Jul"
+msgstr "7月"
+
+msgid "Aug"
+msgstr "8月"
+
+msgid "Sep"
+msgstr "9月"
+
+msgid "Oct"
+msgstr "10月"
+
+msgid "Nov"
+msgstr "11月"
+
+msgid "Dec"
+msgstr "12月"
+
+# Weekdays (Full)
+msgid "Sunday"
+msgstr "星期日"
+
+msgid "Monday"
+msgstr "星期一"
+
+msgid "Tuesday"
+msgstr "星期二"
+
+msgid "Wednesday"
+msgstr "星期三"
+
+msgid "Thursday"
+msgstr "星期四"
+
+msgid "Friday"
+msgstr "星期五"
+
+msgid "Saturday"
+msgstr "星期六"
+
+# Weekdays (Short)
+msgid "Sun"
+msgstr "週日"
+
+msgid "Mon"
+msgstr "週一"
+
+msgid "Tue"
+msgstr "週二"
+
+msgid "Wed"
+msgstr "週三"
+
+msgid "Thu"
+msgstr "週四"
+
+msgid "Fri"
+msgstr "週五"
+
+msgid "Sat"
+msgstr "週六"
+
+# Weekdays (Single-Letter Initials for Mini-Month)
+msgctxt "dow_sun"
+msgid "S"
+msgstr "日"
+
+msgctxt "dow_mon"
+msgid "M"
+msgstr "一"
+
+msgctxt "dow_tue"
+msgid "T"
+msgstr "二"
+
+msgctxt "dow_wed"
+msgid "W"
+msgstr "三"
+
+msgctxt "dow_thu"
+msgid "T"
+msgstr "四"
+
+msgctxt "dow_fri"
+msgid "F"
+msgstr "五"
+
+msgctxt "dow_sat"
+msgid "S"
+msgstr "六"

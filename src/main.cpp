@@ -1,14 +1,17 @@
 /// @file main.cpp
 /// @brief Clean entry point for Calendar.
 
+#include "core/i18n.hpp"
 #include "enki/enki.hpp"
 #include "ui/calendar_shell.hpp"
 
 #include <memory>
 
 int main() {
+    cal::i18n::initialize();
+
     enki::AppConfig config;
-    config.title       = "Calendar";
+    config.title       = cal::i18n::tr("Calendar");
     config.width       = 1080;
     config.height      = 700;
     config.resizable   = true;

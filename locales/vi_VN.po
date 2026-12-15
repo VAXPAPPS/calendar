@@ -1,0 +1,321 @@
+# Calendar — Vietnamese Translation (vi_VN)
+msgid ""
+msgstr ""
+"Project-Id-Version: calendar 0.1.0\n"
+"Language: vi_VN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# Application & Window / Global Menu
+msgid "Calendar"
+msgstr "Lịch"
+
+msgid "New Event..."
+msgstr "Sự kiện mới..."
+
+msgid "Go to Today"
+msgstr "Đi tới Hôm nay"
+
+msgid "Quit"
+msgstr "Thoát"
+
+msgid "View"
+msgstr "Hiển thị"
+
+msgid "By Day"
+msgstr "Theo ngày"
+
+msgid "By Week"
+msgstr "Theo tuần"
+
+msgid "By Month"
+msgstr "Theo tháng"
+
+msgid "By Year"
+msgstr "Theo năm"
+
+msgid "Previous"
+msgstr "Trước"
+
+msgid "Next"
+msgstr "Tiếp"
+
+msgid "Show Sidebar"
+msgstr "Hiện thanh bên"
+
+msgid "Theme: System"
+msgstr "Giao diện: Hệ thống"
+
+msgid "Theme: Light"
+msgstr "Giao diện: Sáng"
+
+msgid "Theme: Dark"
+msgstr "Giao diện: Tối"
+
+msgid "Theme: Live Monet"
+msgstr "Giao diện: Monet động"
+
+# Header & View Switcher
+msgid "Today"
+msgstr "Hôm nay"
+
+msgid "Day"
+msgstr "Ngày"
+
+msgid "Week"
+msgstr "Tuần"
+
+msgid "Month"
+msgstr "Tháng"
+
+msgid "Year"
+msgstr "Năm"
+
+msgid "+ Event"
+msgstr "+ Sự kiện"
+
+# Sidebar & Views
+msgid "Calendars"
+msgstr "Lịch"
+
+msgid "Upcoming"
+msgstr "Sắp tới"
+
+msgid "No upcoming events"
+msgstr "Không có sự kiện sắp tới"
+
+msgid "All Day"
+msgstr "Cả ngày"
+
+msgid "+{count} more"
+msgstr "+{count} sự kiện nữa"
+
+msgid "No events scheduled"
+msgstr "Không có sự kiện nào được lên lịch"
+
+msgid "Click \"+ Event\" in the header to schedule something for this day."
+msgstr "Nhấp vào \"+ Sự kiện\" ở thanh tiêu đề để lên lịch cho ngày này."
+
+msgid "Edit"
+msgstr "Chỉnh sửa"
+
+msgid "Delete"
+msgstr "Xóa"
+
+# Event Dialogs
+msgid "No notes added for this event."
+msgstr "Chưa có ghi chú cho sự kiện này."
+
+msgid "Close"
+msgstr "Đóng"
+
+msgid "Notes"
+msgstr "Ghi chú"
+
+msgid "Event title (e.g. Team Standup)"
+msgstr "Tên sự kiện (vd: Họp nhóm)"
+
+msgid "Notes, agenda, or details..."
+msgstr "Ghi chú, chương trình hoặc chi tiết..."
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid "Save Changes"
+msgstr "Lưu thay đổi"
+
+msgid "Add Event"
+msgstr "Thêm sự kiện"
+
+msgid "New Event"
+msgstr "Sự kiện mới"
+
+msgid "Edit Event"
+msgstr "Chỉnh sửa sự kiện"
+
+msgid "Time"
+msgstr "Thời gian"
+
+# Date & Time Formats
+msgid "{start_month} {start_day} – {end_month} {end_day}, {year}"
+msgstr "{start_day} {start_month} – {end_day} {end_month}, {year}"
+
+msgid "{weekday}, {month} {day}, {year}"
+msgstr "{weekday}, {day} {month}, {year}"
+
+msgid "{month} {year}"
+msgstr "{month} {year}"
+
+msgid "{month} {day} · {time}"
+msgstr "{day} {month} · {time}"
+
+msgid "{time} · {category}"
+msgstr "{time} · {category}"
+
+msgid "AM"
+msgstr "SA"
+
+msgid "PM"
+msgstr "CH"
+
+# Categories
+msgid "Personal"
+msgstr "Cá nhân"
+
+msgid "Work"
+msgstr "Công việc"
+
+msgid "Family"
+msgstr "Gia đình"
+
+msgid "Health"
+msgstr "Sức khỏe"
+
+msgid "Other"
+msgstr "Khác"
+
+# Months (Full)
+msgid "January"
+msgstr "Tháng 1"
+
+msgid "February"
+msgstr "Tháng 2"
+
+msgid "March"
+msgstr "Tháng 3"
+
+msgid "April"
+msgstr "Tháng 4"
+
+msgid "May"
+msgstr "Tháng 5"
+
+msgid "June"
+msgstr "Tháng 6"
+
+msgid "July"
+msgstr "Tháng 7"
+
+msgid "August"
+msgstr "Tháng 8"
+
+msgid "September"
+msgstr "Tháng 9"
+
+msgid "October"
+msgstr "Tháng 10"
+
+msgid "November"
+msgstr "Tháng 11"
+
+msgid "December"
+msgstr "Tháng 12"
+
+# Months (Short)
+msgid "Jan"
+msgstr "Thg 1"
+
+msgid "Feb"
+msgstr "Thg 2"
+
+msgid "Mar"
+msgstr "Thg 3"
+
+msgid "Apr"
+msgstr "Thg 4"
+
+msgid "Jun"
+msgstr "Thg 6"
+
+msgid "Jul"
+msgstr "Thg 7"
+
+msgid "Aug"
+msgstr "Thg 8"
+
+msgid "Sep"
+msgstr "Thg 9"
+
+msgid "Oct"
+msgstr "Thg 10"
+
+msgid "Nov"
+msgstr "Thg 11"
+
+msgid "Dec"
+msgstr "Thg 12"
+
+# Weekdays (Full)
+msgid "Sunday"
+msgstr "Chủ Nhật"
+
+msgid "Monday"
+msgstr "Thứ Hai"
+
+msgid "Tuesday"
+msgstr "Thứ Ba"
+
+msgid "Wednesday"
+msgstr "Thứ Tư"
+
+msgid "Thursday"
+msgstr "Thứ Năm"
+
+msgid "Friday"
+msgstr "Thứ Sáu"
+
+msgid "Saturday"
+msgstr "Thứ Bảy"
+
+# Weekdays (Short)
+msgid "Sun"
+msgstr "CN"
+
+msgid "Mon"
+msgstr "T2"
+
+msgid "Tue"
+msgstr "T3"
+
+msgid "Wed"
+msgstr "T4"
+
+msgid "Thu"
+msgstr "T5"
+
+msgid "Fri"
+msgstr "T6"
+
+msgid "Sat"
+msgstr "T7"
+
+# Weekdays (Single-Letter Initials for Mini-Month)
+msgctxt "dow_sun"
+msgid "S"
+msgstr "C"
+
+msgctxt "dow_mon"
+msgid "M"
+msgstr "2"
+
+msgctxt "dow_tue"
+msgid "T"
+msgstr "3"
+
+msgctxt "dow_wed"
+msgid "W"
+msgstr "4"
+
+msgctxt "dow_thu"
+msgid "T"
+msgstr "5"
+
+msgctxt "dow_fri"
+msgid "F"
+msgstr "6"
+
+msgctxt "dow_sat"
+msgid "S"
+msgstr "7"

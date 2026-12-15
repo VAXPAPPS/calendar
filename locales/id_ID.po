@@ -1,0 +1,321 @@
+# Calendar — Indonesian Translation (id_ID)
+msgid ""
+msgstr ""
+"Project-Id-Version: calendar 0.1.0\n"
+"Language: id_ID\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# Application & Window / Global Menu
+msgid "Calendar"
+msgstr "Kalender"
+
+msgid "New Event..."
+msgstr "Acara Baru..."
+
+msgid "Go to Today"
+msgstr "Ke Hari Ini"
+
+msgid "Quit"
+msgstr "Keluar"
+
+msgid "View"
+msgstr "Tampilan"
+
+msgid "By Day"
+msgstr "Per Hari"
+
+msgid "By Week"
+msgstr "Per Minggu"
+
+msgid "By Month"
+msgstr "Per Bulan"
+
+msgid "By Year"
+msgstr "Per Tahun"
+
+msgid "Previous"
+msgstr "Sebelumnya"
+
+msgid "Next"
+msgstr "Berikutnya"
+
+msgid "Show Sidebar"
+msgstr "Tampilkan Bilah Samping"
+
+msgid "Theme: System"
+msgstr "Tema: Sistem"
+
+msgid "Theme: Light"
+msgstr "Tema: Terang"
+
+msgid "Theme: Dark"
+msgstr "Tema: Gelap"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Monet Langsung"
+
+# Header & View Switcher
+msgid "Today"
+msgstr "Hari Ini"
+
+msgid "Day"
+msgstr "Hari"
+
+msgid "Week"
+msgstr "Minggu"
+
+msgid "Month"
+msgstr "Bulan"
+
+msgid "Year"
+msgstr "Tahun"
+
+msgid "+ Event"
+msgstr "+ Acara"
+
+# Sidebar & Views
+msgid "Calendars"
+msgstr "Kalender"
+
+msgid "Upcoming"
+msgstr "Mendatang"
+
+msgid "No upcoming events"
+msgstr "Tidak ada acara mendatang"
+
+msgid "All Day"
+msgstr "Sepanjang Hari"
+
+msgid "+{count} more"
+msgstr "+{count} lainnya"
+
+msgid "No events scheduled"
+msgstr "Tidak ada acara terjadwal"
+
+msgid "Click \"+ Event\" in the header to schedule something for this day."
+msgstr "Klik \"+ Acara\" di bilah atas untuk menjadwalkan sesuatu pada hari ini."
+
+msgid "Edit"
+msgstr "Edit"
+
+msgid "Delete"
+msgstr "Hapus"
+
+# Event Dialogs
+msgid "No notes added for this event."
+msgstr "Tidak ada catatan untuk acara ini."
+
+msgid "Close"
+msgstr "Tutup"
+
+msgid "Notes"
+msgstr "Catatan"
+
+msgid "Event title (e.g. Team Standup)"
+msgstr "Judul acara (mis. Rapat Tim)"
+
+msgid "Notes, agenda, or details..."
+msgstr "Catatan, agenda, atau detail..."
+
+msgid "Cancel"
+msgstr "Batal"
+
+msgid "Save Changes"
+msgstr "Simpan Perubahan"
+
+msgid "Add Event"
+msgstr "Tambah Acara"
+
+msgid "New Event"
+msgstr "Acara Baru"
+
+msgid "Edit Event"
+msgstr "Edit Acara"
+
+msgid "Time"
+msgstr "Waktu"
+
+# Date & Time Formats
+msgid "{start_month} {start_day} – {end_month} {end_day}, {year}"
+msgstr "{start_day} {start_month} – {end_day} {end_month} {year}"
+
+msgid "{weekday}, {month} {day}, {year}"
+msgstr "{weekday}, {day} {month} {year}"
+
+msgid "{month} {year}"
+msgstr "{month} {year}"
+
+msgid "{month} {day} · {time}"
+msgstr "{day} {month} · {time}"
+
+msgid "{time} · {category}"
+msgstr "{time} · {category}"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+# Categories
+msgid "Personal"
+msgstr "Pribadi"
+
+msgid "Work"
+msgstr "Kerja"
+
+msgid "Family"
+msgstr "Keluarga"
+
+msgid "Health"
+msgstr "Kesehatan"
+
+msgid "Other"
+msgstr "Lainnya"
+
+# Months (Full)
+msgid "January"
+msgstr "Januari"
+
+msgid "February"
+msgstr "Februari"
+
+msgid "March"
+msgstr "Maret"
+
+msgid "April"
+msgstr "April"
+
+msgid "May"
+msgstr "Mei"
+
+msgid "June"
+msgstr "Juni"
+
+msgid "July"
+msgstr "Juli"
+
+msgid "August"
+msgstr "Agustus"
+
+msgid "September"
+msgstr "September"
+
+msgid "October"
+msgstr "Oktober"
+
+msgid "November"
+msgstr "November"
+
+msgid "December"
+msgstr "Desember"
+
+# Months (Short)
+msgid "Jan"
+msgstr "Jan"
+
+msgid "Feb"
+msgstr "Feb"
+
+msgid "Mar"
+msgstr "Mar"
+
+msgid "Apr"
+msgstr "Apr"
+
+msgid "Jun"
+msgstr "Jun"
+
+msgid "Jul"
+msgstr "Jul"
+
+msgid "Aug"
+msgstr "Agu"
+
+msgid "Sep"
+msgstr "Sep"
+
+msgid "Oct"
+msgstr "Okt"
+
+msgid "Nov"
+msgstr "Nov"
+
+msgid "Dec"
+msgstr "Des"
+
+# Weekdays (Full)
+msgid "Sunday"
+msgstr "Minggu"
+
+msgid "Monday"
+msgstr "Senin"
+
+msgid "Tuesday"
+msgstr "Selasa"
+
+msgid "Wednesday"
+msgstr "Rabu"
+
+msgid "Thursday"
+msgstr "Kamis"
+
+msgid "Friday"
+msgstr "Jumat"
+
+msgid "Saturday"
+msgstr "Sabtu"
+
+# Weekdays (Short)
+msgid "Sun"
+msgstr "Min"
+
+msgid "Mon"
+msgstr "Sen"
+
+msgid "Tue"
+msgstr "Sel"
+
+msgid "Wed"
+msgstr "Rab"
+
+msgid "Thu"
+msgstr "Kam"
+
+msgid "Fri"
+msgstr "Jum"
+
+msgid "Sat"
+msgstr "Sab"
+
+# Weekdays (Single-Letter Initials for Mini-Month)
+msgctxt "dow_sun"
+msgid "S"
+msgstr "M"
+
+msgctxt "dow_mon"
+msgid "M"
+msgstr "S"
+
+msgctxt "dow_tue"
+msgid "T"
+msgstr "S"
+
+msgctxt "dow_wed"
+msgid "W"
+msgstr "R"
+
+msgctxt "dow_thu"
+msgid "T"
+msgstr "K"
+
+msgctxt "dow_fri"
+msgid "F"
+msgstr "J"
+
+msgctxt "dow_sat"
+msgid "S"
+msgstr "S"

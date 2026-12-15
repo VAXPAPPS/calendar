@@ -1,0 +1,321 @@
+# Calendar — German Translation (de_DE)
+msgid ""
+msgstr ""
+"Project-Id-Version: calendar 0.1.0\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window / Global Menu
+msgid "Calendar"
+msgstr "Kalender"
+
+msgid "New Event..."
+msgstr "Neuer Termin..."
+
+msgid "Go to Today"
+msgstr "Zu Heute gehen"
+
+msgid "Quit"
+msgstr "Beenden"
+
+msgid "View"
+msgstr "Ansicht"
+
+msgid "By Day"
+msgstr "Nach Tag"
+
+msgid "By Week"
+msgstr "Nach Woche"
+
+msgid "By Month"
+msgstr "Nach Monat"
+
+msgid "By Year"
+msgstr "Nach Jahr"
+
+msgid "Previous"
+msgstr "Zurück"
+
+msgid "Next"
+msgstr "Weiter"
+
+msgid "Show Sidebar"
+msgstr "Seitenleiste anzeigen"
+
+msgid "Theme: System"
+msgstr "Design: System"
+
+msgid "Theme: Light"
+msgstr "Design: Hell"
+
+msgid "Theme: Dark"
+msgstr "Design: Dunkel"
+
+msgid "Theme: Live Monet"
+msgstr "Design: Live-Monet"
+
+# Header & View Switcher
+msgid "Today"
+msgstr "Heute"
+
+msgid "Day"
+msgstr "Tag"
+
+msgid "Week"
+msgstr "Woche"
+
+msgid "Month"
+msgstr "Monat"
+
+msgid "Year"
+msgstr "Jahr"
+
+msgid "+ Event"
+msgstr "+ Termin"
+
+# Sidebar & Views
+msgid "Calendars"
+msgstr "Kalender"
+
+msgid "Upcoming"
+msgstr "Demnächst"
+
+msgid "No upcoming events"
+msgstr "Keine bevorstehenden Termine"
+
+msgid "All Day"
+msgstr "Ganztägig"
+
+msgid "+{count} more"
+msgstr "+{count} weitere"
+
+msgid "No events scheduled"
+msgstr "Keine Termine geplant"
+
+msgid "Click \"+ Event\" in the header to schedule something for this day."
+msgstr "Klicken Sie oben auf \"+ Termin\", um etwas für diesen Tag zu planen."
+
+msgid "Edit"
+msgstr "Bearbeiten"
+
+msgid "Delete"
+msgstr "Löschen"
+
+# Event Dialogs
+msgid "No notes added for this event."
+msgstr "Keine Notizen zu diesem Termin hinzugefügt."
+
+msgid "Close"
+msgstr "Schließen"
+
+msgid "Notes"
+msgstr "Notizen"
+
+msgid "Event title (e.g. Team Standup)"
+msgstr "Termintitel (z. B. Team-Meeting)"
+
+msgid "Notes, agenda, or details..."
+msgstr "Notizen, Tagesordnung oder Details..."
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Save Changes"
+msgstr "Änderungen speichern"
+
+msgid "Add Event"
+msgstr "Termin hinzufügen"
+
+msgid "New Event"
+msgstr "Neuer Termin"
+
+msgid "Edit Event"
+msgstr "Termin bearbeiten"
+
+msgid "Time"
+msgstr "Uhrzeit"
+
+# Date & Time Formats
+msgid "{start_month} {start_day} – {end_month} {end_day}, {year}"
+msgstr "{start_day}. {start_month} – {end_day}. {end_month} {year}"
+
+msgid "{weekday}, {month} {day}, {year}"
+msgstr "{weekday}, {day}. {month} {year}"
+
+msgid "{month} {year}"
+msgstr "{month} {year}"
+
+msgid "{month} {day} · {time}"
+msgstr "{day}. {month} · {time}"
+
+msgid "{time} · {category}"
+msgstr "{time} · {category}"
+
+msgid "AM"
+msgstr "vorm."
+
+msgid "PM"
+msgstr "nachm."
+
+# Categories
+msgid "Personal"
+msgstr "Privat"
+
+msgid "Work"
+msgstr "Arbeit"
+
+msgid "Family"
+msgstr "Familie"
+
+msgid "Health"
+msgstr "Gesundheit"
+
+msgid "Other"
+msgstr "Sonstiges"
+
+# Months (Full)
+msgid "January"
+msgstr "Januar"
+
+msgid "February"
+msgstr "Februar"
+
+msgid "March"
+msgstr "März"
+
+msgid "April"
+msgstr "April"
+
+msgid "May"
+msgstr "Mai"
+
+msgid "June"
+msgstr "Juni"
+
+msgid "July"
+msgstr "Juli"
+
+msgid "August"
+msgstr "August"
+
+msgid "September"
+msgstr "September"
+
+msgid "October"
+msgstr "Oktober"
+
+msgid "November"
+msgstr "November"
+
+msgid "December"
+msgstr "Dezember"
+
+# Months (Short)
+msgid "Jan"
+msgstr "Jan"
+
+msgid "Feb"
+msgstr "Feb"
+
+msgid "Mar"
+msgstr "Mär"
+
+msgid "Apr"
+msgstr "Apr"
+
+msgid "Jun"
+msgstr "Jun"
+
+msgid "Jul"
+msgstr "Jul"
+
+msgid "Aug"
+msgstr "Aug"
+
+msgid "Sep"
+msgstr "Sep"
+
+msgid "Oct"
+msgstr "Okt"
+
+msgid "Nov"
+msgstr "Nov"
+
+msgid "Dec"
+msgstr "Dez"
+
+# Weekdays (Full)
+msgid "Sunday"
+msgstr "Sonntag"
+
+msgid "Monday"
+msgstr "Montag"
+
+msgid "Tuesday"
+msgstr "Dienstag"
+
+msgid "Wednesday"
+msgstr "Mittwoch"
+
+msgid "Thursday"
+msgstr "Donnerstag"
+
+msgid "Friday"
+msgstr "Freitag"
+
+msgid "Saturday"
+msgstr "Samstag"
+
+# Weekdays (Short)
+msgid "Sun"
+msgstr "So"
+
+msgid "Mon"
+msgstr "Mo"
+
+msgid "Tue"
+msgstr "Di"
+
+msgid "Wed"
+msgstr "Mi"
+
+msgid "Thu"
+msgstr "Do"
+
+msgid "Fri"
+msgstr "Fr"
+
+msgid "Sat"
+msgstr "Sa"
+
+# Weekdays (Single-Letter Initials for Mini-Month)
+msgctxt "dow_sun"
+msgid "S"
+msgstr "S"
+
+msgctxt "dow_mon"
+msgid "M"
+msgstr "M"
+
+msgctxt "dow_tue"
+msgid "T"
+msgstr "D"
+
+msgctxt "dow_wed"
+msgid "W"
+msgstr "M"
+
+msgctxt "dow_thu"
+msgid "T"
+msgstr "D"
+
+msgctxt "dow_fri"
+msgid "F"
+msgstr "F"
+
+msgctxt "dow_sat"
+msgid "S"
+msgstr "S"

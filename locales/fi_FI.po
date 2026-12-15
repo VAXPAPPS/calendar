@@ -1,0 +1,321 @@
+# Calendar — Finnish Translation (fi_FI)
+msgid ""
+msgstr ""
+"Project-Id-Version: calendar 0.1.0\n"
+"Language: fi_FI\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window / Global Menu
+msgid "Calendar"
+msgstr "Kalenteri"
+
+msgid "New Event..."
+msgstr "Uusi tapahtuma..."
+
+msgid "Go to Today"
+msgstr "Siirry tähän päivään"
+
+msgid "Quit"
+msgstr "Lopeta"
+
+msgid "View"
+msgstr "Näytä"
+
+msgid "By Day"
+msgstr "Päivittäin"
+
+msgid "By Week"
+msgstr "Viikoittain"
+
+msgid "By Month"
+msgstr "Kuukausittain"
+
+msgid "By Year"
+msgstr "Vuosittain"
+
+msgid "Previous"
+msgstr "Edellinen"
+
+msgid "Next"
+msgstr "Seuraava"
+
+msgid "Show Sidebar"
+msgstr "Näytä sivupalkki"
+
+msgid "Theme: System"
+msgstr "Teema: Järjestelmä"
+
+msgid "Theme: Light"
+msgstr "Teema: Vaalea"
+
+msgid "Theme: Dark"
+msgstr "Teema: Tumma"
+
+msgid "Theme: Live Monet"
+msgstr "Teema: Live Monet"
+
+# Header & View Switcher
+msgid "Today"
+msgstr "Tänään"
+
+msgid "Day"
+msgstr "Päivä"
+
+msgid "Week"
+msgstr "Viikko"
+
+msgid "Month"
+msgstr "Kuukausi"
+
+msgid "Year"
+msgstr "Vuosi"
+
+msgid "+ Event"
+msgstr "+ Tapahtuma"
+
+# Sidebar & Views
+msgid "Calendars"
+msgstr "Kalenterit"
+
+msgid "Upcoming"
+msgstr "Tulevat"
+
+msgid "No upcoming events"
+msgstr "Ei tulevia tapahtumia"
+
+msgid "All Day"
+msgstr "Koko päivä"
+
+msgid "+{count} more"
+msgstr "+{count} lisää"
+
+msgid "No events scheduled"
+msgstr "Ei ajastettuja tapahtumia"
+
+msgid "Click \"+ Event\" in the header to schedule something for this day."
+msgstr "Napsauta otsikossa \"+ Tapahtuma\" lisätäksesi tapahtuman tälle päivälle."
+
+msgid "Edit"
+msgstr "Muokkaa"
+
+msgid "Delete"
+msgstr "Poista"
+
+# Event Dialogs
+msgid "No notes added for this event."
+msgstr "Tälle tapahtumalle ei ole lisätty muistiinpanoja."
+
+msgid "Close"
+msgstr "Sulje"
+
+msgid "Notes"
+msgstr "Muistiinpanot"
+
+msgid "Event title (e.g. Team Standup)"
+msgstr "Tapahtuman otsikko (esim. Tiimipalaveri)"
+
+msgid "Notes, agenda, or details..."
+msgstr "Muistiinpanot, esityslista tai tiedot..."
+
+msgid "Cancel"
+msgstr "Peruuta"
+
+msgid "Save Changes"
+msgstr "Tallenna muutokset"
+
+msgid "Add Event"
+msgstr "Lisää tapahtuma"
+
+msgid "New Event"
+msgstr "Uusi tapahtuma"
+
+msgid "Edit Event"
+msgstr "Muokkaa tapahtumaa"
+
+msgid "Time"
+msgstr "Aika"
+
+# Date & Time Formats
+msgid "{start_month} {start_day} – {end_month} {end_day}, {year}"
+msgstr "{start_day}. {start_month} – {end_day}. {end_month} {year}"
+
+msgid "{weekday}, {month} {day}, {year}"
+msgstr "{weekday}, {day}. {month} {year}"
+
+msgid "{month} {year}"
+msgstr "{month} {year}"
+
+msgid "{month} {day} · {time}"
+msgstr "{day}. {month} · {time}"
+
+msgid "{time} · {category}"
+msgstr "{time} · {category}"
+
+msgid "AM"
+msgstr "ap."
+
+msgid "PM"
+msgstr "ip."
+
+# Categories
+msgid "Personal"
+msgstr "Henkilökohtainen"
+
+msgid "Work"
+msgstr "Työ"
+
+msgid "Family"
+msgstr "Perhe"
+
+msgid "Health"
+msgstr "Terveys"
+
+msgid "Other"
+msgstr "Muu"
+
+# Months (Full)
+msgid "January"
+msgstr "tammikuu"
+
+msgid "February"
+msgstr "helmikuu"
+
+msgid "March"
+msgstr "maaliskuu"
+
+msgid "April"
+msgstr "huhtikuu"
+
+msgid "May"
+msgstr "toukokuu"
+
+msgid "June"
+msgstr "kesäkuu"
+
+msgid "July"
+msgstr "heinäkuu"
+
+msgid "August"
+msgstr "elokuu"
+
+msgid "September"
+msgstr "syyskuu"
+
+msgid "October"
+msgstr "lokakuu"
+
+msgid "November"
+msgstr "marraskuu"
+
+msgid "December"
+msgstr "joulukuu"
+
+# Months (Short)
+msgid "Jan"
+msgstr "tammi"
+
+msgid "Feb"
+msgstr "helmi"
+
+msgid "Mar"
+msgstr "maalis"
+
+msgid "Apr"
+msgstr "huhti"
+
+msgid "Jun"
+msgstr "kesä"
+
+msgid "Jul"
+msgstr "heinä"
+
+msgid "Aug"
+msgstr "elo"
+
+msgid "Sep"
+msgstr "syys"
+
+msgid "Oct"
+msgstr "loka"
+
+msgid "Nov"
+msgstr "marras"
+
+msgid "Dec"
+msgstr "joulu"
+
+# Weekdays (Full)
+msgid "Sunday"
+msgstr "sunnuntai"
+
+msgid "Monday"
+msgstr "maanantai"
+
+msgid "Tuesday"
+msgstr "tiistai"
+
+msgid "Wednesday"
+msgstr "keskiviikko"
+
+msgid "Thursday"
+msgstr "torstai"
+
+msgid "Friday"
+msgstr "perjantai"
+
+msgid "Saturday"
+msgstr "lauantai"
+
+# Weekdays (Short)
+msgid "Sun"
+msgstr "su"
+
+msgid "Mon"
+msgstr "ma"
+
+msgid "Tue"
+msgstr "ti"
+
+msgid "Wed"
+msgstr "ke"
+
+msgid "Thu"
+msgstr "to"
+
+msgid "Fri"
+msgstr "pe"
+
+msgid "Sat"
+msgstr "la"
+
+# Weekdays (Single-Letter Initials for Mini-Month)
+msgctxt "dow_sun"
+msgid "S"
+msgstr "S"
+
+msgctxt "dow_mon"
+msgid "M"
+msgstr "M"
+
+msgctxt "dow_tue"
+msgid "T"
+msgstr "T"
+
+msgctxt "dow_wed"
+msgid "W"
+msgstr "K"
+
+msgctxt "dow_thu"
+msgid "T"
+msgstr "T"
+
+msgctxt "dow_fri"
+msgid "F"
+msgstr "P"
+
+msgctxt "dow_sat"
+msgid "S"
+msgstr "L"

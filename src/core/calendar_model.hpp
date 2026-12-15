@@ -80,12 +80,13 @@ struct CalendarState {
 [[nodiscard]] Date addMonths(Date d, int delta) noexcept;
 [[nodiscard]] Date startOfWeek(Date d) noexcept; // Sunday
 
-[[nodiscard]] std::string_view monthName(int month) noexcept;
-[[nodiscard]] std::string_view shortMonthName(int month) noexcept;
-[[nodiscard]] std::string_view weekdayName(int dow) noexcept;
-[[nodiscard]] std::string_view shortWeekdayName(int dow) noexcept;
+[[nodiscard]] std::string      monthName(int month);
+[[nodiscard]] std::string      shortMonthName(int month);
+[[nodiscard]] std::string      weekdayName(int dow);
+[[nodiscard]] std::string      shortWeekdayName(int dow);
+[[nodiscard]] std::string      shortWeekdayInitial(int dow);
 
-[[nodiscard]] std::string_view categoryName(Category cat) noexcept;
+[[nodiscard]] std::string      categoryName(Category cat);
 [[nodiscard]] enki::Color      categoryColor(Category cat) noexcept;
 [[nodiscard]] std::string      formatTime(int hour, int minute);
 

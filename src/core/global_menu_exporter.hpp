@@ -35,9 +35,10 @@ enum class GlobalMenuAction : uint16_t {
 };
 
 struct GlobalMenuState {
-    int  view_mode    = 2; // 0: Day, 1: Week, 2: Month, 3: Year
-    bool show_sidebar = true;
-    int  theme_mode   = 0; // 0: System, 1: Light, 2: Dark, 3: Live
+    int         view_mode    = 2; // 0: Day, 1: Week, 2: Month, 3: Year
+    bool        show_sidebar = true;
+    int         theme_mode   = 0; // 0: System, 1: Light, 2: Dark, 3: Live
+    std::string locale_tag;
 
     [[nodiscard]] bool operator==(const GlobalMenuState& o) const noexcept = default;
 };

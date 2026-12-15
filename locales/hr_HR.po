@@ -1,0 +1,321 @@
+# Calendar — Croatian Translation (hr_HR)
+msgid ""
+msgstr ""
+"Project-Id-Version: calendar 0.1.0\n"
+"Language: hr_HR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+# Application & Window / Global Menu
+msgid "Calendar"
+msgstr "Kalendar"
+
+msgid "New Event..."
+msgstr "Novi događaj..."
+
+msgid "Go to Today"
+msgstr "Idi na danas"
+
+msgid "Quit"
+msgstr "Izlaz"
+
+msgid "View"
+msgstr "Prikaz"
+
+msgid "By Day"
+msgstr "Po danu"
+
+msgid "By Week"
+msgstr "Po tjednu"
+
+msgid "By Month"
+msgstr "Po mjesecu"
+
+msgid "By Year"
+msgstr "Po godini"
+
+msgid "Previous"
+msgstr "Prethodno"
+
+msgid "Next"
+msgstr "Sljedeće"
+
+msgid "Show Sidebar"
+msgstr "Prikaži bočnu traku"
+
+msgid "Theme: System"
+msgstr "Tema: Sustav"
+
+msgid "Theme: Light"
+msgstr "Tema: Svijetla"
+
+msgid "Theme: Dark"
+msgstr "Tema: Tamna"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Živi Monet"
+
+# Header & View Switcher
+msgid "Today"
+msgstr "Danas"
+
+msgid "Day"
+msgstr "Dan"
+
+msgid "Week"
+msgstr "Tjedan"
+
+msgid "Month"
+msgstr "Mjesec"
+
+msgid "Year"
+msgstr "Godina"
+
+msgid "+ Event"
+msgstr "+ Događaj"
+
+# Sidebar & Views
+msgid "Calendars"
+msgstr "Kalendari"
+
+msgid "Upcoming"
+msgstr "Nadolazeće"
+
+msgid "No upcoming events"
+msgstr "Nema nadolazećih događaja"
+
+msgid "All Day"
+msgstr "Cijeli dan"
+
+msgid "+{count} more"
+msgstr "+{count} više"
+
+msgid "No events scheduled"
+msgstr "Nema zakazanih događaja"
+
+msgid "Click \"+ Event\" in the header to schedule something for this day."
+msgstr "Kliknite \"+ Događaj\" u zaglavlju kako biste zakazali nešto za ovaj dan."
+
+msgid "Edit"
+msgstr "Uredi"
+
+msgid "Delete"
+msgstr "Obriši"
+
+# Event Dialogs
+msgid "No notes added for this event."
+msgstr "Za ovaj događaj nisu dodane bilješke."
+
+msgid "Close"
+msgstr "Zatvori"
+
+msgid "Notes"
+msgstr "Bilješke"
+
+msgid "Event title (e.g. Team Standup)"
+msgstr "Naziv događaja (npr. Timski sastanak)"
+
+msgid "Notes, agenda, or details..."
+msgstr "Bilješke, dnevni red ili detalji..."
+
+msgid "Cancel"
+msgstr "Odustani"
+
+msgid "Save Changes"
+msgstr "Spremi promjene"
+
+msgid "Add Event"
+msgstr "Dodaj događaj"
+
+msgid "New Event"
+msgstr "Novi događaj"
+
+msgid "Edit Event"
+msgstr "Uredi događaj"
+
+msgid "Time"
+msgstr "Vrijeme"
+
+# Date & Time Formats
+msgid "{start_month} {start_day} – {end_month} {end_day}, {year}"
+msgstr "{start_day}. {start_month} – {end_day}. {end_month} {year}."
+
+msgid "{weekday}, {month} {day}, {year}"
+msgstr "{weekday}, {day}. {month} {year}."
+
+msgid "{month} {year}"
+msgstr "{month} {year}."
+
+msgid "{month} {day} · {time}"
+msgstr "{day}. {month} · {time}"
+
+msgid "{time} · {category}"
+msgstr "{time} · {category}"
+
+msgid "AM"
+msgstr "prijepodne"
+
+msgid "PM"
+msgstr "poslijepodne"
+
+# Categories
+msgid "Personal"
+msgstr "Osobno"
+
+msgid "Work"
+msgstr "Posao"
+
+msgid "Family"
+msgstr "Obitelj"
+
+msgid "Health"
+msgstr "Zdravlje"
+
+msgid "Other"
+msgstr "Ostalo"
+
+# Months (Full)
+msgid "January"
+msgstr "siječanj"
+
+msgid "February"
+msgstr "veljača"
+
+msgid "March"
+msgstr "ožujak"
+
+msgid "April"
+msgstr "travanj"
+
+msgid "May"
+msgstr "svibanj"
+
+msgid "June"
+msgstr "lipanj"
+
+msgid "July"
+msgstr "srpanj"
+
+msgid "August"
+msgstr "kolovoz"
+
+msgid "September"
+msgstr "rujan"
+
+msgid "October"
+msgstr "listopad"
+
+msgid "November"
+msgstr "studeni"
+
+msgid "December"
+msgstr "prosinac"
+
+# Months (Short)
+msgid "Jan"
+msgstr "sij"
+
+msgid "Feb"
+msgstr "velj"
+
+msgid "Mar"
+msgstr "ožu"
+
+msgid "Apr"
+msgstr "tra"
+
+msgid "Jun"
+msgstr "lip"
+
+msgid "Jul"
+msgstr "srp"
+
+msgid "Aug"
+msgstr "kol"
+
+msgid "Sep"
+msgstr "ruj"
+
+msgid "Oct"
+msgstr "lis"
+
+msgid "Nov"
+msgstr "stu"
+
+msgid "Dec"
+msgstr "pro"
+
+# Weekdays (Full)
+msgid "Sunday"
+msgstr "nedjelja"
+
+msgid "Monday"
+msgstr "ponedjeljak"
+
+msgid "Tuesday"
+msgstr "utorak"
+
+msgid "Wednesday"
+msgstr "srijeda"
+
+msgid "Thursday"
+msgstr "četvrtak"
+
+msgid "Friday"
+msgstr "petak"
+
+msgid "Saturday"
+msgstr "subota"
+
+# Weekdays (Short)
+msgid "Sun"
+msgstr "ned"
+
+msgid "Mon"
+msgstr "pon"
+
+msgid "Tue"
+msgstr "uto"
+
+msgid "Wed"
+msgstr "sri"
+
+msgid "Thu"
+msgstr "čet"
+
+msgid "Fri"
+msgstr "pet"
+
+msgid "Sat"
+msgstr "sub"
+
+# Weekdays (Single-Letter Initials for Mini-Month)
+msgctxt "dow_sun"
+msgid "S"
+msgstr "N"
+
+msgctxt "dow_mon"
+msgid "M"
+msgstr "P"
+
+msgctxt "dow_tue"
+msgid "T"
+msgstr "U"
+
+msgctxt "dow_wed"
+msgid "W"
+msgstr "S"
+
+msgctxt "dow_thu"
+msgid "T"
+msgstr "Č"
+
+msgctxt "dow_fri"
+msgid "F"
+msgstr "P"
+
+msgctxt "dow_sat"
+msgid "S"
+msgstr "S"

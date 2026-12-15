@@ -1,0 +1,321 @@
+# Calendar — Latvian Translation (lv_LV)
+msgid ""
+msgstr ""
+"Project-Id-Version: calendar 0.1.0\n"
+"Language: lv_LV\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
+
+# Application & Window / Global Menu
+msgid "Calendar"
+msgstr "Kalendārs"
+
+msgid "New Event..."
+msgstr "Jauns pasākums..."
+
+msgid "Go to Today"
+msgstr "Doties uz šodienu"
+
+msgid "Quit"
+msgstr "Iziet"
+
+msgid "View"
+msgstr "Skats"
+
+msgid "By Day"
+msgstr "Pa dienām"
+
+msgid "By Week"
+msgstr "Pa nedēļām"
+
+msgid "By Month"
+msgstr "Pa mēnešiem"
+
+msgid "By Year"
+msgstr "Pa gadiem"
+
+msgid "Previous"
+msgstr "Iepriekšējais"
+
+msgid "Next"
+msgstr "Nākamais"
+
+msgid "Show Sidebar"
+msgstr "Rādīt sānjoslu"
+
+msgid "Theme: System"
+msgstr "Motīvs: Sistēma"
+
+msgid "Theme: Light"
+msgstr "Motīvs: Gaišs"
+
+msgid "Theme: Dark"
+msgstr "Motīvs: Tumšs"
+
+msgid "Theme: Live Monet"
+msgstr "Motīvs: Dzīvais Monet"
+
+# Header & View Switcher
+msgid "Today"
+msgstr "Šodien"
+
+msgid "Day"
+msgstr "Diena"
+
+msgid "Week"
+msgstr "Nedēļa"
+
+msgid "Month"
+msgstr "Mēnesis"
+
+msgid "Year"
+msgstr "Gads"
+
+msgid "+ Event"
+msgstr "+ Pasākums"
+
+# Sidebar & Views
+msgid "Calendars"
+msgstr "Kalendāri"
+
+msgid "Upcoming"
+msgstr "Tuvojas"
+
+msgid "No upcoming events"
+msgstr "Nav gaidāmu pasākumu"
+
+msgid "All Day"
+msgstr "Visu dienu"
+
+msgid "+{count} more"
+msgstr "+{count} vēl"
+
+msgid "No events scheduled"
+msgstr "Nav ieplānotu pasākumu"
+
+msgid "Click \"+ Event\" in the header to schedule something for this day."
+msgstr "Noklikšķiniet uz \"+ Pasākums\" galvenē, lai ieplānotu ko šai dienai."
+
+msgid "Edit"
+msgstr "Rediģēt"
+
+msgid "Delete"
+msgstr "Dzēst"
+
+# Event Dialogs
+msgid "No notes added for this event."
+msgstr "Šim pasākumam nav pievienotu piezīmju."
+
+msgid "Close"
+msgstr "Aizvērt"
+
+msgid "Notes"
+msgstr "Piezīmes"
+
+msgid "Event title (e.g. Team Standup)"
+msgstr "Pasākuma nosaukums (piem., Komandas sapulce)"
+
+msgid "Notes, agenda, or details..."
+msgstr "Piezīmes, darba kārtība vai informācija..."
+
+msgid "Cancel"
+msgstr "Atcelt"
+
+msgid "Save Changes"
+msgstr "Saglabāt izmaiņas"
+
+msgid "Add Event"
+msgstr "Pievienot pasākumu"
+
+msgid "New Event"
+msgstr "Jauns pasākums"
+
+msgid "Edit Event"
+msgstr "Rediģēt pasākumu"
+
+msgid "Time"
+msgstr "Laiks"
+
+# Date & Time Formats
+msgid "{start_month} {start_day} – {end_month} {end_day}, {year}"
+msgstr "{year}. gada {start_day}. {start_month} – {end_day}. {end_month}"
+
+msgid "{weekday}, {month} {day}, {year}"
+msgstr "{weekday}, {year}. gada {day}. {month}"
+
+msgid "{month} {year}"
+msgstr "{year}. gada {month}"
+
+msgid "{month} {day} · {time}"
+msgstr "{day}. {month} · {time}"
+
+msgid "{time} · {category}"
+msgstr "{time} · {category}"
+
+msgid "AM"
+msgstr "priekšp."
+
+msgid "PM"
+msgstr "pēcp."
+
+# Categories
+msgid "Personal"
+msgstr "Personīgi"
+
+msgid "Work"
+msgstr "Darbs"
+
+msgid "Family"
+msgstr "Ģimene"
+
+msgid "Health"
+msgstr "Veselība"
+
+msgid "Other"
+msgstr "Citi"
+
+# Months (Full)
+msgid "January"
+msgstr "Janvāris"
+
+msgid "February"
+msgstr "Februāris"
+
+msgid "March"
+msgstr "Marts"
+
+msgid "April"
+msgstr "Aprīlis"
+
+msgid "May"
+msgstr "Maijs"
+
+msgid "June"
+msgstr "Jūnijs"
+
+msgid "July"
+msgstr "Jūlijs"
+
+msgid "August"
+msgstr "Augusts"
+
+msgid "September"
+msgstr "Septembris"
+
+msgid "October"
+msgstr "Oktobris"
+
+msgid "November"
+msgstr "Novembris"
+
+msgid "December"
+msgstr "Decembris"
+
+# Months (Short)
+msgid "Jan"
+msgstr "Janv."
+
+msgid "Feb"
+msgstr "Febr."
+
+msgid "Mar"
+msgstr "Marts"
+
+msgid "Apr"
+msgstr "Apr."
+
+msgid "Jun"
+msgstr "Jūn."
+
+msgid "Jul"
+msgstr "Jūl."
+
+msgid "Aug"
+msgstr "Aug."
+
+msgid "Sep"
+msgstr "Sept."
+
+msgid "Oct"
+msgstr "Okt."
+
+msgid "Nov"
+msgstr "Nov."
+
+msgid "Dec"
+msgstr "Dec."
+
+# Weekdays (Full)
+msgid "Sunday"
+msgstr "Svētdiena"
+
+msgid "Monday"
+msgstr "Pirmdiena"
+
+msgid "Tuesday"
+msgstr "Otrdiena"
+
+msgid "Wednesday"
+msgstr "Trešdiena"
+
+msgid "Thursday"
+msgstr "Ceturtdiena"
+
+msgid "Friday"
+msgstr "Piektdiena"
+
+msgid "Saturday"
+msgstr "Sestdiena"
+
+# Weekdays (Short)
+msgid "Sun"
+msgstr "Sv"
+
+msgid "Mon"
+msgstr "Pr"
+
+msgid "Tue"
+msgstr "Ot"
+
+msgid "Wed"
+msgstr "Tr"
+
+msgid "Thu"
+msgstr "Ce"
+
+msgid "Fri"
+msgstr "Pk"
+
+msgid "Sat"
+msgstr "Se"
+
+# Weekdays (Single-Letter Initials for Mini-Month)
+msgctxt "dow_sun"
+msgid "S"
+msgstr "S"
+
+msgctxt "dow_mon"
+msgid "M"
+msgstr "P"
+
+msgctxt "dow_tue"
+msgid "T"
+msgstr "O"
+
+msgctxt "dow_wed"
+msgid "W"
+msgstr "T"
+
+msgctxt "dow_thu"
+msgid "T"
+msgstr "C"
+
+msgctxt "dow_fri"
+msgid "F"
+msgstr "P"
+
+msgctxt "dow_sat"
+msgid "S"
+msgstr "S"

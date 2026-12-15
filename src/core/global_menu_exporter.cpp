@@ -2,6 +2,7 @@
 /// @brief Sovereign D-Bus Global Menu exporter for Calendar (com.canonical.dbusmenu).
 
 #include "global_menu_exporter.hpp"
+#include "core/i18n.hpp"
 
 #ifdef CAL_HAS_DBUS
 #include <dbus/dbus.h>
@@ -113,29 +114,29 @@ MenuNode build_menu_tree(const GlobalMenuState& st) {
     root.id = 0;
 
     // 1. Calendar
-    root.children.push_back(make_sub(1, "Calendar", {
-        make_item(101, "New Event...", A::NewEvent,  {"Control", "N"}),
-        make_item(102, "Go to Today",  A::GoToToday, {"Control", "T"}),
+    root.children.push_back(make_sub(1, i18n::tr("Calendar"), {
+        make_item(101, i18n::tr("New Event..."), A::NewEvent,  {"Control", "N"}),
+        make_item(102, i18n::tr("Go to Today"),  A::GoToToday, {"Control", "T"}),
         make_sep(190),
-        make_item(103, "Quit",         A::QuitApp,   {"Control", "Q"}),
+        make_item(103, i18n::tr("Quit"),         A::QuitApp,   {"Control", "Q"}),
     }));
 
     // 2. View
-    root.children.push_back(make_sub(2, "View", {
-        make_item(201, "By Day",   A::ViewDay,   {"Control", "1"}, true, true, st.view_mode == 0),
-        make_item(202, "By Week",  A::ViewWeek,  {"Control", "2"}, true, true, st.view_mode == 1),
-        make_item(203, "By Month", A::ViewMonth, {"Control", "3"}, true, true, st.view_mode == 2),
-        make_item(204, "By Year",  A::ViewYear,  {"Control", "4"}, true, true, st.view_mode == 3),
+    root.children.push_back(make_sub(2, i18n::tr("View"), {
+        make_item(201, i18n::tr("By Day"),   A::ViewDay,   {"Control", "1"}, true, true, st.view_mode == 0),
+        make_item(202, i18n::tr("By Week"),  A::ViewWeek,  {"Control", "2"}, true, true, st.view_mode == 1),
+        make_item(203, i18n::tr("By Month"), A::ViewMonth, {"Control", "3"}, true, true, st.view_mode == 2),
+        make_item(204, i18n::tr("By Year"),  A::ViewYear,  {"Control", "4"}, true, true, st.view_mode == 3),
         make_sep(290),
-        make_item(205, "Previous", A::GoPrev,    {"Control", "Left"}),
-        make_item(206, "Next",     A::GoNext,    {"Control", "Right"}),
+        make_item(205, i18n::tr("Previous"), A::GoPrev,    {"Control", "Left"}),
+        make_item(206, i18n::tr("Next"),     A::GoNext,    {"Control", "Right"}),
         make_sep(291),
-        make_item(207, "Show Sidebar", A::ToggleSidebar, {"Control", "S"}, true, true, st.show_sidebar),
+        make_item(207, i18n::tr("Show Sidebar"), A::ToggleSidebar, {"Control", "S"}, true, true, st.show_sidebar),
         make_sep(292),
-        make_item(208, "Theme: System",     A::ThemeSystem, {}, true, true, st.theme_mode == 0),
-        make_item(209, "Theme: Light",      A::ThemeLight,  {}, true, true, st.theme_mode == 1),
-        make_item(210, "Theme: Dark",       A::ThemeDark,   {}, true, true, st.theme_mode == 2),
-        make_item(211, "Theme: Live Monet", A::ThemeLive,   {}, true, true, st.theme_mode == 3),
+        make_item(208, i18n::tr("Theme: System"),     A::ThemeSystem, {}, true, true, st.theme_mode == 0),
+        make_item(209, i18n::tr("Theme: Light"),      A::ThemeLight,  {}, true, true, st.theme_mode == 1),
+        make_item(210, i18n::tr("Theme: Dark"),       A::ThemeDark,   {}, true, true, st.theme_mode == 2),
+        make_item(211, i18n::tr("Theme: Live Monet"), A::ThemeLive,   {}, true, true, st.theme_mode == 3),
     }));
 
     return root;

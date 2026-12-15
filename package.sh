@@ -42,6 +42,10 @@ install -m 0755 "$BUILD_DIR/calendar" "$STAGE_DIR/usr/bin/calendar"
 if [ -f "$SCRIPT_DIR/calendar.desktop" ]; then
     install -m 0644 "$SCRIPT_DIR/calendar.desktop" "$STAGE_DIR/usr/share/applications/calendar.desktop"
 fi
+if [ -d "$SCRIPT_DIR/locales" ]; then
+    mkdir -p "$STAGE_DIR/usr/share/calendar/locales"
+    cp -r "$SCRIPT_DIR/locales/"* "$STAGE_DIR/usr/share/calendar/locales/"
+fi
 
 # Strip binary symbols to reduce package footprint
 if command -v strip >/dev/null 2>&1; then

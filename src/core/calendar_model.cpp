@@ -2,6 +2,7 @@
 /// @brief Gregorian date arithmetic, TSV event persistence, and CalendarCubit implementation.
 
 #include "calendar_model.hpp"
+#include "core/i18n.hpp"
 
 #include <algorithm>
 #include <cstdio>
@@ -76,47 +77,58 @@ Date startOfWeek(Date d) noexcept {
     return addDays(d, -dayOfWeek(d));
 }
 
-std::string_view monthName(int month) noexcept {
+std::string monthName(int month) {
     static constexpr const char* kNames[12] = {
         "January", "February", "March", "April", "May", "June",
         "July", "August", "September", "October", "November", "December"
     };
-    if (month < 1 || month > 12) return "";
-    return kNames[month - 1];
+    if (month < 1 || month > 12) return {};
+    return i18n::tr(kNames[month - 1]);
 }
 
-std::string_view shortMonthName(int month) noexcept {
+std::string shortMonthName(int month) {
     static constexpr const char* kNames[12] = {
         "Jan", "Feb", "Mar", "Apr", "May", "Jun",
         "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"
     };
-    if (month < 1 || month > 12) return "";
-    return kNames[month - 1];
+    if (month < 1 || month > 12) return {};
+    return i18n::tr(kNames[month - 1]);
 }
 
-std::string_view weekdayName(int dow) noexcept {
+std::string weekdayName(int dow) {
     static constexpr const char* kNames[7] = {
         "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"
     };
-    if (dow < 0 || dow > 6) return "";
-    return kNames[dow];
+    if (dow < 0 || dow > 6) return {};
+    return i18n::tr(kNames[dow]);
 }
 
-std::string_view shortWeekdayName(int dow) noexcept {
+std::string shortWeekdayName(int dow) {
     static constexpr const char* kNames[7] = {
         "Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"
     };
-    if (dow < 0 || dow > 6) return "";
-    return kNames[dow];
+    if (dow < 0 || dow > 6) return {};
+    return i18n::tr(kNames[dow]);
 }
 
-std::string_view categoryName(Category cat) noexcept {
+std::string shortWeekdayInitial(int dow) {
+    static constexpr const char* kCtx[7] = {
+        "dow_sun", "dow_mon", "dow_tue", "dow_wed", "dow_thu", "dow_fri", "dow_sat"
+    };
+    static constexpr const char* kLetters[7] = {
+        "S", "M", "T", "W", "T", "F", "S"
+    };
+    if (dow < 0 || dow > 6) return {};
+    return i18n::tr_context(kCtx[dow], kLetters[dow]);
+}
+
+std::string categoryName(Category cat) {
     switch (cat) {
-        case Category::Personal: return "Personal";
-        case Category::Work:     return "Work";
-        case Category::Family:   return "Family";
-        case Category::Health:   return "Health";
-        default:                 return "Other";
+        case Category::Personal: return i18n::tr("Personal");
+        case Category::Work:     return i18n::tr("Work");
+        case Category::Family:   return i18n::tr("Family");
+        case Category::Health:   return i18n::tr("Health");
+        default:                 return i18n::tr("Other");
     }
 }
 
@@ -134,9 +146,9 @@ std::string formatTime(int hour, int minute) {
     char buf[16];
     int h12 = hour % 12;
     if (h12 == 0) h12 = 12;
-    const char* ampm = (hour < 12) ? "AM" : "PM";
-    std::snprintf(buf, sizeof(buf), "%d:%02d %s", h12, minute, ampm);
-    return std::string(buf);
+    std::string ampm = (hour < 12) ? i18n::tr("AM") : i18n::tr("PM");
+    std::snprintf(buf, sizeof(buf), "%d:%02d", h12, minute);
+    return std::string(buf) + " " + ampm;
 }
 
 // ════════════════════════════════════════════════════════════════

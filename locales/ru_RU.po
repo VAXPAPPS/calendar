@@ -1,0 +1,321 @@
+# Calendar — Russian Translation (ru_RU)
+msgid ""
+msgstr ""
+"Project-Id-Version: calendar 0.1.0\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+# Application & Window / Global Menu
+msgid "Calendar"
+msgstr "Календарь"
+
+msgid "New Event..."
+msgstr "Новое событие..."
+
+msgid "Go to Today"
+msgstr "Перейти к сегодняшнему дню"
+
+msgid "Quit"
+msgstr "Выход"
+
+msgid "View"
+msgstr "Вид"
+
+msgid "By Day"
+msgstr "По дням"
+
+msgid "By Week"
+msgstr "По неделям"
+
+msgid "By Month"
+msgstr "По месяцам"
+
+msgid "By Year"
+msgstr "По годам"
+
+msgid "Previous"
+msgstr "Назад"
+
+msgid "Next"
+msgstr "Далее"
+
+msgid "Show Sidebar"
+msgstr "Показать боковую панель"
+
+msgid "Theme: System"
+msgstr "Тема: Системная"
+
+msgid "Theme: Light"
+msgstr "Тема: Светлая"
+
+msgid "Theme: Dark"
+msgstr "Тема: Тёмная"
+
+msgid "Theme: Live Monet"
+msgstr "Тема: Живой Monet"
+
+# Header & View Switcher
+msgid "Today"
+msgstr "Сегодня"
+
+msgid "Day"
+msgstr "День"
+
+msgid "Week"
+msgstr "Неделя"
+
+msgid "Month"
+msgstr "Месяц"
+
+msgid "Year"
+msgstr "Год"
+
+msgid "+ Event"
+msgstr "+ Событие"
+
+# Sidebar & Views
+msgid "Calendars"
+msgstr "Календари"
+
+msgid "Upcoming"
+msgstr "Предстоящие"
+
+msgid "No upcoming events"
+msgstr "Нет предстоящих событий"
+
+msgid "All Day"
+msgstr "Весь день"
+
+msgid "+{count} more"
+msgstr "+ ещё {count}"
+
+msgid "No events scheduled"
+msgstr "Нет запланированных событий"
+
+msgid "Click \"+ Event\" in the header to schedule something for this day."
+msgstr "Нажмите \"+ Событие\" в заголовке, чтобы запланировать что-нибудь на этот день."
+
+msgid "Edit"
+msgstr "Изменить"
+
+msgid "Delete"
+msgstr "Удалить"
+
+# Event Dialogs
+msgid "No notes added for this event."
+msgstr "К этому событию нет заметок."
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Notes"
+msgstr "Заметки"
+
+msgid "Event title (e.g. Team Standup)"
+msgstr "Название события (напр., Совещание команды)"
+
+msgid "Notes, agenda, or details..."
+msgstr "Заметки, повестка или подробности..."
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Save Changes"
+msgstr "Сохранить изменения"
+
+msgid "Add Event"
+msgstr "Добавить событие"
+
+msgid "New Event"
+msgstr "Новое событие"
+
+msgid "Edit Event"
+msgstr "Изменить событие"
+
+msgid "Time"
+msgstr "Время"
+
+# Date & Time Formats
+msgid "{start_month} {start_day} – {end_month} {end_day}, {year}"
+msgstr "{start_day} {start_month} – {end_day} {end_month} {year}"
+
+msgid "{weekday}, {month} {day}, {year}"
+msgstr "{weekday}, {day} {month} {year}"
+
+msgid "{month} {year}"
+msgstr "{month} {year}"
+
+msgid "{month} {day} · {time}"
+msgstr "{day} {month} · {time}"
+
+msgid "{time} · {category}"
+msgstr "{time} · {category}"
+
+msgid "AM"
+msgstr "ДП"
+
+msgid "PM"
+msgstr "ПП"
+
+# Categories
+msgid "Personal"
+msgstr "Личное"
+
+msgid "Work"
+msgstr "Работа"
+
+msgid "Family"
+msgstr "Семья"
+
+msgid "Health"
+msgstr "Здоровье"
+
+msgid "Other"
+msgstr "Другое"
+
+# Months (Full)
+msgid "January"
+msgstr "Январь"
+
+msgid "February"
+msgstr "Февраль"
+
+msgid "March"
+msgstr "Март"
+
+msgid "April"
+msgstr "Апрель"
+
+msgid "May"
+msgstr "Май"
+
+msgid "June"
+msgstr "Июнь"
+
+msgid "July"
+msgstr "Июль"
+
+msgid "August"
+msgstr "Август"
+
+msgid "September"
+msgstr "Сентябрь"
+
+msgid "October"
+msgstr "Октябрь"
+
+msgid "November"
+msgstr "Ноябрь"
+
+msgid "December"
+msgstr "Декабрь"
+
+# Months (Short)
+msgid "Jan"
+msgstr "янв"
+
+msgid "Feb"
+msgstr "фев"
+
+msgid "Mar"
+msgstr "мар"
+
+msgid "Apr"
+msgstr "апр"
+
+msgid "Jun"
+msgstr "июн"
+
+msgid "Jul"
+msgstr "июл"
+
+msgid "Aug"
+msgstr "авг"
+
+msgid "Sep"
+msgstr "сен"
+
+msgid "Oct"
+msgstr "окт"
+
+msgid "Nov"
+msgstr "ноя"
+
+msgid "Dec"
+msgstr "дек"
+
+# Weekdays (Full)
+msgid "Sunday"
+msgstr "воскресенье"
+
+msgid "Monday"
+msgstr "понедельник"
+
+msgid "Tuesday"
+msgstr "вторник"
+
+msgid "Wednesday"
+msgstr "среда"
+
+msgid "Thursday"
+msgstr "четверг"
+
+msgid "Friday"
+msgstr "пятница"
+
+msgid "Saturday"
+msgstr "суббота"
+
+# Weekdays (Short)
+msgid "Sun"
+msgstr "вс"
+
+msgid "Mon"
+msgstr "пн"
+
+msgid "Tue"
+msgstr "вт"
+
+msgid "Wed"
+msgstr "ср"
+
+msgid "Thu"
+msgstr "чт"
+
+msgid "Fri"
+msgstr "пт"
+
+msgid "Sat"
+msgstr "сб"
+
+# Weekdays (Single-Letter Initials for Mini-Month)
+msgctxt "dow_sun"
+msgid "S"
+msgstr "В"
+
+msgctxt "dow_mon"
+msgid "M"
+msgstr "П"
+
+msgctxt "dow_tue"
+msgid "T"
+msgstr "В"
+
+msgctxt "dow_wed"
+msgid "W"
+msgstr "С"
+
+msgctxt "dow_thu"
+msgid "T"
+msgstr "Ч"
+
+msgctxt "dow_fri"
+msgid "F"
+msgstr "П"
+
+msgctxt "dow_sat"
+msgid "S"
+msgstr "С"

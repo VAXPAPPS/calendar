@@ -1,0 +1,321 @@
+# Calendar — Turkish Translation (tr_TR)
+msgid ""
+msgstr ""
+"Project-Id-Version: calendar 0.1.0\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window / Global Menu
+msgid "Calendar"
+msgstr "Takvim"
+
+msgid "New Event..."
+msgstr "Yeni Etkinlik..."
+
+msgid "Go to Today"
+msgstr "Bugüne Git"
+
+msgid "Quit"
+msgstr "Çıkış"
+
+msgid "View"
+msgstr "Görünüm"
+
+msgid "By Day"
+msgstr "Güne Göre"
+
+msgid "By Week"
+msgstr "Haftaya Göre"
+
+msgid "By Month"
+msgstr "Aya Göre"
+
+msgid "By Year"
+msgstr "Yıla Göre"
+
+msgid "Previous"
+msgstr "Önceki"
+
+msgid "Next"
+msgstr "Sonraki"
+
+msgid "Show Sidebar"
+msgstr "Kenar Çubuğunu Göster"
+
+msgid "Theme: System"
+msgstr "Tema: Sistem"
+
+msgid "Theme: Light"
+msgstr "Tema: Açık"
+
+msgid "Theme: Dark"
+msgstr "Tema: Koyu"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Canlı Monet"
+
+# Header & View Switcher
+msgid "Today"
+msgstr "Bugün"
+
+msgid "Day"
+msgstr "Gün"
+
+msgid "Week"
+msgstr "Hafta"
+
+msgid "Month"
+msgstr "Ay"
+
+msgid "Year"
+msgstr "Yıl"
+
+msgid "+ Event"
+msgstr "+ Etkinlik"
+
+# Sidebar & Views
+msgid "Calendars"
+msgstr "Takvimler"
+
+msgid "Upcoming"
+msgstr "Yaklaşan"
+
+msgid "No upcoming events"
+msgstr "Yaklaşan etkinlik yok"
+
+msgid "All Day"
+msgstr "Tüm Gün"
+
+msgid "+{count} more"
+msgstr "+{count} daha"
+
+msgid "No events scheduled"
+msgstr "Planlanmış etkinlik yok"
+
+msgid "Click \"+ Event\" in the header to schedule something for this day."
+msgstr "Bu gün için bir etkinlik planlamak üzere üstbilgideki \"+ Etkinlik\" düğmesine tıklayın."
+
+msgid "Edit"
+msgstr "Düzenle"
+
+msgid "Delete"
+msgstr "Sil"
+
+# Event Dialogs
+msgid "No notes added for this event."
+msgstr "Bu etkinlik için not eklenmedi."
+
+msgid "Close"
+msgstr "Kapat"
+
+msgid "Notes"
+msgstr "Notlar"
+
+msgid "Event title (e.g. Team Standup)"
+msgstr "Etkinlik başlığı (ör. Ekip Toplantısı)"
+
+msgid "Notes, agenda, or details..."
+msgstr "Notlar, gündem veya ayrıntılar..."
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Save Changes"
+msgstr "Değişiklikleri Kaydet"
+
+msgid "Add Event"
+msgstr "Etkinlik Ekle"
+
+msgid "New Event"
+msgstr "Yeni Etkinlik"
+
+msgid "Edit Event"
+msgstr "Etkinliği Düzenle"
+
+msgid "Time"
+msgstr "Saat"
+
+# Date & Time Formats
+msgid "{start_month} {start_day} – {end_month} {end_day}, {year}"
+msgstr "{start_day} {start_month} – {end_day} {end_month} {year}"
+
+msgid "{weekday}, {month} {day}, {year}"
+msgstr "{day} {month} {year} {weekday}"
+
+msgid "{month} {year}"
+msgstr "{month} {year}"
+
+msgid "{month} {day} · {time}"
+msgstr "{day} {month} · {time}"
+
+msgid "{time} · {category}"
+msgstr "{time} · {category}"
+
+msgid "AM"
+msgstr "ÖÖ"
+
+msgid "PM"
+msgstr "ÖS"
+
+# Categories
+msgid "Personal"
+msgstr "Kişisel"
+
+msgid "Work"
+msgstr "İş"
+
+msgid "Family"
+msgstr "Aile"
+
+msgid "Health"
+msgstr "Sağlık"
+
+msgid "Other"
+msgstr "Diğer"
+
+# Months (Full)
+msgid "January"
+msgstr "Ocak"
+
+msgid "February"
+msgstr "Şubat"
+
+msgid "March"
+msgstr "Mart"
+
+msgid "April"
+msgstr "Nisan"
+
+msgid "May"
+msgstr "Mayıs"
+
+msgid "June"
+msgstr "Haziran"
+
+msgid "July"
+msgstr "Temmuz"
+
+msgid "August"
+msgstr "Ağustos"
+
+msgid "September"
+msgstr "Eylül"
+
+msgid "October"
+msgstr "Ekim"
+
+msgid "November"
+msgstr "Kasım"
+
+msgid "December"
+msgstr "Aralık"
+
+# Months (Short)
+msgid "Jan"
+msgstr "Oca"
+
+msgid "Feb"
+msgstr "Şub"
+
+msgid "Mar"
+msgstr "Mar"
+
+msgid "Apr"
+msgstr "Nis"
+
+msgid "Jun"
+msgstr "Haz"
+
+msgid "Jul"
+msgstr "Tem"
+
+msgid "Aug"
+msgstr "Ağu"
+
+msgid "Sep"
+msgstr "Eyl"
+
+msgid "Oct"
+msgstr "Eki"
+
+msgid "Nov"
+msgstr "Kas"
+
+msgid "Dec"
+msgstr "Ara"
+
+# Weekdays (Full)
+msgid "Sunday"
+msgstr "Pazar"
+
+msgid "Monday"
+msgstr "Pazartesi"
+
+msgid "Tuesday"
+msgstr "Salı"
+
+msgid "Wednesday"
+msgstr "Çarşamba"
+
+msgid "Thursday"
+msgstr "Perşembe"
+
+msgid "Friday"
+msgstr "Cuma"
+
+msgid "Saturday"
+msgstr "Cumartesi"
+
+# Weekdays (Short)
+msgid "Sun"
+msgstr "Paz"
+
+msgid "Mon"
+msgstr "Pzt"
+
+msgid "Tue"
+msgstr "Sal"
+
+msgid "Wed"
+msgstr "Çar"
+
+msgid "Thu"
+msgstr "Per"
+
+msgid "Fri"
+msgstr "Cum"
+
+msgid "Sat"
+msgstr "Cmt"
+
+# Weekdays (Single-Letter Initials for Mini-Month)
+msgctxt "dow_sun"
+msgid "S"
+msgstr "P"
+
+msgctxt "dow_mon"
+msgid "M"
+msgstr "P"
+
+msgctxt "dow_tue"
+msgid "T"
+msgstr "S"
+
+msgctxt "dow_wed"
+msgid "W"
+msgstr "Ç"
+
+msgctxt "dow_thu"
+msgid "T"
+msgstr "P"
+
+msgctxt "dow_fri"
+msgid "F"
+msgstr "C"
+
+msgctxt "dow_sat"
+msgid "S"
+msgstr "C"

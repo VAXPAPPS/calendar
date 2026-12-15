@@ -1,0 +1,321 @@
+# Calendar — Uzbek Translation (uz_UZ)
+msgid ""
+msgstr ""
+"Project-Id-Version: calendar 0.1.0\n"
+"Language: uz_UZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window / Global Menu
+msgid "Calendar"
+msgstr "Taqvim"
+
+msgid "New Event..."
+msgstr "Yangi tadbir..."
+
+msgid "Go to Today"
+msgstr "Bugunga o'tish"
+
+msgid "Quit"
+msgstr "Chiqish"
+
+msgid "View"
+msgstr "Ko'rinish"
+
+msgid "By Day"
+msgstr "Kun bo'yicha"
+
+msgid "By Week"
+msgstr "Hafta bo'yicha"
+
+msgid "By Month"
+msgstr "Oy bo'yicha"
+
+msgid "By Year"
+msgstr "Yil bo'yicha"
+
+msgid "Previous"
+msgstr "Oldingi"
+
+msgid "Next"
+msgstr "Keyingi"
+
+msgid "Show Sidebar"
+msgstr "Yon panelni ko'rsatish"
+
+msgid "Theme: System"
+msgstr "Mavzu: Tizim"
+
+msgid "Theme: Light"
+msgstr "Mavzu: Yorug'"
+
+msgid "Theme: Dark"
+msgstr "Mavzu: Qorong'i"
+
+msgid "Theme: Live Monet"
+msgstr "Mavzu: Jonli Monet"
+
+# Header & View Switcher
+msgid "Today"
+msgstr "Bugun"
+
+msgid "Day"
+msgstr "Kun"
+
+msgid "Week"
+msgstr "Hafta"
+
+msgid "Month"
+msgstr "Oy"
+
+msgid "Year"
+msgstr "Yil"
+
+msgid "+ Event"
+msgstr "+ Tadbir"
+
+# Sidebar & Views
+msgid "Calendars"
+msgstr "Taqvimlar"
+
+msgid "Upcoming"
+msgstr "Kelgusi"
+
+msgid "No upcoming events"
+msgstr "Kelgusi tadbirlar yo'q"
+
+msgid "All Day"
+msgstr "Kun bo'yi"
+
+msgid "+{count} more"
+msgstr "yana +{count}"
+
+msgid "No events scheduled"
+msgstr "Rejalashtirilgan tadbirlar yo'q"
+
+msgid "Click \"+ Event\" in the header to schedule something for this day."
+msgstr "Ushbu kun uchun biror narsa rejalashtirish uchun sarlavhadagi \"+ Tadbir\" tugmasini bosing."
+
+msgid "Edit"
+msgstr "Tahrirlash"
+
+msgid "Delete"
+msgstr "O'chirish"
+
+# Event Dialogs
+msgid "No notes added for this event."
+msgstr "Ushbu tadbir uchun eslatmalar qo'shilmagan."
+
+msgid "Close"
+msgstr "Yopish"
+
+msgid "Notes"
+msgstr "Eslatmalar"
+
+msgid "Event title (e.g. Team Standup)"
+msgstr "Tadbir nomi (masalan, Jamoa yig'ilishi)"
+
+msgid "Notes, agenda, or details..."
+msgstr "Eslatmalar, kun tartibi yoki tafsilotlar..."
+
+msgid "Cancel"
+msgstr "Bekor qilish"
+
+msgid "Save Changes"
+msgstr "O'zgarishlarni saqlash"
+
+msgid "Add Event"
+msgstr "Tadbir qo'shish"
+
+msgid "New Event"
+msgstr "Yangi tadbir"
+
+msgid "Edit Event"
+msgstr "Tadbirni tahrirlash"
+
+msgid "Time"
+msgstr "Vaqt"
+
+# Date & Time Formats
+msgid "{start_month} {start_day} – {end_month} {end_day}, {year}"
+msgstr "{start_day}-{start_month} – {end_day}-{end_month}, {year}"
+
+msgid "{weekday}, {month} {day}, {year}"
+msgstr "{weekday}, {day}-{month}, {year}"
+
+msgid "{month} {year}"
+msgstr "{month} {year}"
+
+msgid "{month} {day} · {time}"
+msgstr "{day}-{month} · {time}"
+
+msgid "{time} · {category}"
+msgstr "{time} · {category}"
+
+msgid "AM"
+msgstr "TO"
+
+msgid "PM"
+msgstr "TK"
+
+# Categories
+msgid "Personal"
+msgstr "Shaxsiy"
+
+msgid "Work"
+msgstr "Ish"
+
+msgid "Family"
+msgstr "Oila"
+
+msgid "Health"
+msgstr "Salomatlik"
+
+msgid "Other"
+msgstr "Boshqa"
+
+# Months (Full)
+msgid "January"
+msgstr "Yanvar"
+
+msgid "February"
+msgstr "Fevral"
+
+msgid "March"
+msgstr "Mart"
+
+msgid "April"
+msgstr "Aprel"
+
+msgid "May"
+msgstr "May"
+
+msgid "June"
+msgstr "Iyun"
+
+msgid "July"
+msgstr "Iyul"
+
+msgid "August"
+msgstr "Avgust"
+
+msgid "September"
+msgstr "Sentabr"
+
+msgid "October"
+msgstr "Oktabr"
+
+msgid "November"
+msgstr "Noyabr"
+
+msgid "December"
+msgstr "Dekabr"
+
+# Months (Short)
+msgid "Jan"
+msgstr "Yan"
+
+msgid "Feb"
+msgstr "Fev"
+
+msgid "Mar"
+msgstr "Mar"
+
+msgid "Apr"
+msgstr "Apr"
+
+msgid "Jun"
+msgstr "Iyn"
+
+msgid "Jul"
+msgstr "Iyl"
+
+msgid "Aug"
+msgstr "Avg"
+
+msgid "Sep"
+msgstr "Sen"
+
+msgid "Oct"
+msgstr "Okt"
+
+msgid "Nov"
+msgstr "Noy"
+
+msgid "Dec"
+msgstr "Dek"
+
+# Weekdays (Full)
+msgid "Sunday"
+msgstr "Yakshanba"
+
+msgid "Monday"
+msgstr "Dushanba"
+
+msgid "Tuesday"
+msgstr "Seshanba"
+
+msgid "Wednesday"
+msgstr "Chorshanba"
+
+msgid "Thursday"
+msgstr "Payshanba"
+
+msgid "Friday"
+msgstr "Juma"
+
+msgid "Saturday"
+msgstr "Shanba"
+
+# Weekdays (Short)
+msgid "Sun"
+msgstr "Yak"
+
+msgid "Mon"
+msgstr "Dush"
+
+msgid "Tue"
+msgstr "Sesh"
+
+msgid "Wed"
+msgstr "Chor"
+
+msgid "Thu"
+msgstr "Pay"
+
+msgid "Fri"
+msgstr "Jum"
+
+msgid "Sat"
+msgstr "Shan"
+
+# Weekdays (Single-Letter Initials for Mini-Month)
+msgctxt "dow_sun"
+msgid "S"
+msgstr "Y"
+
+msgctxt "dow_mon"
+msgid "M"
+msgstr "D"
+
+msgctxt "dow_tue"
+msgid "T"
+msgstr "S"
+
+msgctxt "dow_wed"
+msgid "W"
+msgstr "C"
+
+msgctxt "dow_thu"
+msgid "T"
+msgstr "P"
+
+msgctxt "dow_fri"
+msgid "F"
+msgstr "J"
+
+msgctxt "dow_sat"
+msgid "S"
+msgstr "S"

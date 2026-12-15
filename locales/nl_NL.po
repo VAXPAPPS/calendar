@@ -1,0 +1,321 @@
+# Calendar — Dutch (Netherlands) Translation (nl_NL)
+msgid ""
+msgstr ""
+"Project-Id-Version: calendar 0.1.0\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window / Global Menu
+msgid "Calendar"
+msgstr "Agenda"
+
+msgid "New Event..."
+msgstr "Nieuwe afspraak..."
+
+msgid "Go to Today"
+msgstr "Ga naar vandaag"
+
+msgid "Quit"
+msgstr "Afsluiten"
+
+msgid "View"
+msgstr "Beeld"
+
+msgid "By Day"
+msgstr "Per dag"
+
+msgid "By Week"
+msgstr "Per week"
+
+msgid "By Month"
+msgstr "Per maand"
+
+msgid "By Year"
+msgstr "Per jaar"
+
+msgid "Previous"
+msgstr "Vorige"
+
+msgid "Next"
+msgstr "Volgende"
+
+msgid "Show Sidebar"
+msgstr "Zijbalk tonen"
+
+msgid "Theme: System"
+msgstr "Thema: Systeem"
+
+msgid "Theme: Light"
+msgstr "Thema: Licht"
+
+msgid "Theme: Dark"
+msgstr "Thema: Donker"
+
+msgid "Theme: Live Monet"
+msgstr "Thema: Live Monet"
+
+# Header & View Switcher
+msgid "Today"
+msgstr "Vandaag"
+
+msgid "Day"
+msgstr "Dag"
+
+msgid "Week"
+msgstr "Week"
+
+msgid "Month"
+msgstr "Maand"
+
+msgid "Year"
+msgstr "Jaar"
+
+msgid "+ Event"
+msgstr "+ Afspraak"
+
+# Sidebar & Views
+msgid "Calendars"
+msgstr "Agenda's"
+
+msgid "Upcoming"
+msgstr "Aankomend"
+
+msgid "No upcoming events"
+msgstr "Geen aankomende afspraken"
+
+msgid "All Day"
+msgstr "Hele dag"
+
+msgid "+{count} more"
+msgstr "+{count} meer"
+
+msgid "No events scheduled"
+msgstr "Geen afspraken gepland"
+
+msgid "Click \"+ Event\" in the header to schedule something for this day."
+msgstr "Klik op \"+ Afspraak\" in de kopbalk om iets voor deze dag te plannen."
+
+msgid "Edit"
+msgstr "Bewerken"
+
+msgid "Delete"
+msgstr "Verwijderen"
+
+# Event Dialogs
+msgid "No notes added for this event."
+msgstr "Geen notities toegevoegd voor deze afspraak."
+
+msgid "Close"
+msgstr "Sluiten"
+
+msgid "Notes"
+msgstr "Notities"
+
+msgid "Event title (e.g. Team Standup)"
+msgstr "Titel van afspraak (bijv. Teamoverleg)"
+
+msgid "Notes, agenda, or details..."
+msgstr "Notities, agenda of details..."
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgid "Save Changes"
+msgstr "Wijzigingen opslaan"
+
+msgid "Add Event"
+msgstr "Afspraak toevoegen"
+
+msgid "New Event"
+msgstr "Nieuwe afspraak"
+
+msgid "Edit Event"
+msgstr "Afspraak bewerken"
+
+msgid "Time"
+msgstr "Tijd"
+
+# Date & Time Formats
+msgid "{start_month} {start_day} – {end_month} {end_day}, {year}"
+msgstr "{start_day} {start_month} – {end_day} {end_month} {year}"
+
+msgid "{weekday}, {month} {day}, {year}"
+msgstr "{weekday} {day} {month} {year}"
+
+msgid "{month} {year}"
+msgstr "{month} {year}"
+
+msgid "{month} {day} · {time}"
+msgstr "{day} {month} · {time}"
+
+msgid "{time} · {category}"
+msgstr "{time} · {category}"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+# Categories
+msgid "Personal"
+msgstr "Persoonlijk"
+
+msgid "Work"
+msgstr "Werk"
+
+msgid "Family"
+msgstr "Familie"
+
+msgid "Health"
+msgstr "Gezondheid"
+
+msgid "Other"
+msgstr "Overig"
+
+# Months (Full)
+msgid "January"
+msgstr "januari"
+
+msgid "February"
+msgstr "februari"
+
+msgid "March"
+msgstr "maart"
+
+msgid "April"
+msgstr "april"
+
+msgid "May"
+msgstr "mei"
+
+msgid "June"
+msgstr "juni"
+
+msgid "July"
+msgstr "juli"
+
+msgid "August"
+msgstr "augustus"
+
+msgid "September"
+msgstr "september"
+
+msgid "October"
+msgstr "oktober"
+
+msgid "November"
+msgstr "november"
+
+msgid "December"
+msgstr "december"
+
+# Months (Short)
+msgid "Jan"
+msgstr "jan"
+
+msgid "Feb"
+msgstr "feb"
+
+msgid "Mar"
+msgstr "mrt"
+
+msgid "Apr"
+msgstr "apr"
+
+msgid "Jun"
+msgstr "jun"
+
+msgid "Jul"
+msgstr "jul"
+
+msgid "Aug"
+msgstr "aug"
+
+msgid "Sep"
+msgstr "sep"
+
+msgid "Oct"
+msgstr "okt"
+
+msgid "Nov"
+msgstr "nov"
+
+msgid "Dec"
+msgstr "dec"
+
+# Weekdays (Full)
+msgid "Sunday"
+msgstr "zondag"
+
+msgid "Monday"
+msgstr "maandag"
+
+msgid "Tuesday"
+msgstr "dinsdag"
+
+msgid "Wednesday"
+msgstr "woensdag"
+
+msgid "Thursday"
+msgstr "donderdag"
+
+msgid "Friday"
+msgstr "vrijdag"
+
+msgid "Saturday"
+msgstr "zaterdag"
+
+# Weekdays (Short)
+msgid "Sun"
+msgstr "zo"
+
+msgid "Mon"
+msgstr "ma"
+
+msgid "Tue"
+msgstr "di"
+
+msgid "Wed"
+msgstr "wo"
+
+msgid "Thu"
+msgstr "do"
+
+msgid "Fri"
+msgstr "vr"
+
+msgid "Sat"
+msgstr "za"
+
+# Weekdays (Single-Letter Initials for Mini-Month)
+msgctxt "dow_sun"
+msgid "S"
+msgstr "Z"
+
+msgctxt "dow_mon"
+msgid "M"
+msgstr "M"
+
+msgctxt "dow_tue"
+msgid "T"
+msgstr "D"
+
+msgctxt "dow_wed"
+msgid "W"
+msgstr "W"
+
+msgctxt "dow_thu"
+msgid "T"
+msgstr "D"
+
+msgctxt "dow_fri"
+msgid "F"
+msgstr "V"
+
+msgctxt "dow_sat"
+msgid "S"
+msgstr "Z"

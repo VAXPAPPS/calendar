@@ -1,0 +1,321 @@
+# Calendar — Bulgarian Translation (bg_BG)
+msgid ""
+msgstr ""
+"Project-Id-Version: calendar 0.1.0\n"
+"Language: bg_BG\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window / Global Menu
+msgid "Calendar"
+msgstr "Календар"
+
+msgid "New Event..."
+msgstr "Ново събитие..."
+
+msgid "Go to Today"
+msgstr "Към днес"
+
+msgid "Quit"
+msgstr "Изход"
+
+msgid "View"
+msgstr "Изглед"
+
+msgid "By Day"
+msgstr "По ден"
+
+msgid "By Week"
+msgstr "По седмица"
+
+msgid "By Month"
+msgstr "По месец"
+
+msgid "By Year"
+msgstr "По година"
+
+msgid "Previous"
+msgstr "Предишен"
+
+msgid "Next"
+msgstr "Следващ"
+
+msgid "Show Sidebar"
+msgstr "Покажи страничната лента"
+
+msgid "Theme: System"
+msgstr "Тема: Системна"
+
+msgid "Theme: Light"
+msgstr "Тема: Светла"
+
+msgid "Theme: Dark"
+msgstr "Тема: Тъмна"
+
+msgid "Theme: Live Monet"
+msgstr "Тема: Жив Моне"
+
+# Header & View Switcher
+msgid "Today"
+msgstr "Днес"
+
+msgid "Day"
+msgstr "Ден"
+
+msgid "Week"
+msgstr "Седмица"
+
+msgid "Month"
+msgstr "Месец"
+
+msgid "Year"
+msgstr "Година"
+
+msgid "+ Event"
+msgstr "+ Събитие"
+
+# Sidebar & Views
+msgid "Calendars"
+msgstr "Календари"
+
+msgid "Upcoming"
+msgstr "Предстоящи"
+
+msgid "No upcoming events"
+msgstr "Няма предстоящи събития"
+
+msgid "All Day"
+msgstr "Цял ден"
+
+msgid "+{count} more"
+msgstr "+{count} още"
+
+msgid "No events scheduled"
+msgstr "Няма планирани събития"
+
+msgid "Click \"+ Event\" in the header to schedule something for this day."
+msgstr "Щракнете върху \"+ Събитие\" в заглавната лента, за да планирате нещо за този ден."
+
+msgid "Edit"
+msgstr "Редактиране"
+
+msgid "Delete"
+msgstr "Изтриване"
+
+# Event Dialogs
+msgid "No notes added for this event."
+msgstr "Няма добавени бележки за това събитие."
+
+msgid "Close"
+msgstr "Затваряне"
+
+msgid "Notes"
+msgstr "Бележки"
+
+msgid "Event title (e.g. Team Standup)"
+msgstr "Заглавие на събитието (напр. Екипна среща)"
+
+msgid "Notes, agenda, or details..."
+msgstr "Бележки, дневен ред или подробности..."
+
+msgid "Cancel"
+msgstr "Отказ"
+
+msgid "Save Changes"
+msgstr "Запази промените"
+
+msgid "Add Event"
+msgstr "Добави събитие"
+
+msgid "New Event"
+msgstr "Ново събитие"
+
+msgid "Edit Event"
+msgstr "Редактиране на събитие"
+
+msgid "Time"
+msgstr "Час"
+
+# Date & Time Formats
+msgid "{start_month} {start_day} – {end_month} {end_day}, {year}"
+msgstr "{start_day} {start_month} – {end_day} {end_month}, {year}"
+
+msgid "{weekday}, {month} {day}, {year}"
+msgstr "{weekday}, {day} {month} {year} г."
+
+msgid "{month} {year}"
+msgstr "{month} {year}"
+
+msgid "{month} {day} · {time}"
+msgstr "{day} {month} · {time}"
+
+msgid "{time} · {category}"
+msgstr "{time} · {category}"
+
+msgid "AM"
+msgstr "пр.об."
+
+msgid "PM"
+msgstr "сл.об."
+
+# Categories
+msgid "Personal"
+msgstr "Лични"
+
+msgid "Work"
+msgstr "Работа"
+
+msgid "Family"
+msgstr "Семейство"
+
+msgid "Health"
+msgstr "Здраве"
+
+msgid "Other"
+msgstr "Други"
+
+# Months (Full)
+msgid "January"
+msgstr "Януари"
+
+msgid "February"
+msgstr "Февруари"
+
+msgid "March"
+msgstr "Март"
+
+msgid "April"
+msgstr "Април"
+
+msgid "May"
+msgstr "Май"
+
+msgid "June"
+msgstr "Юни"
+
+msgid "July"
+msgstr "Юли"
+
+msgid "August"
+msgstr "Август"
+
+msgid "September"
+msgstr "Септември"
+
+msgid "October"
+msgstr "Октомври"
+
+msgid "November"
+msgstr "Ноември"
+
+msgid "December"
+msgstr "Декември"
+
+# Months (Short)
+msgid "Jan"
+msgstr "Яну"
+
+msgid "Feb"
+msgstr "Фев"
+
+msgid "Mar"
+msgstr "Мар"
+
+msgid "Apr"
+msgstr "Апр"
+
+msgid "Jun"
+msgstr "Юни"
+
+msgid "Jul"
+msgstr "Юли"
+
+msgid "Aug"
+msgstr "Авг"
+
+msgid "Sep"
+msgstr "Сеп"
+
+msgid "Oct"
+msgstr "Окт"
+
+msgid "Nov"
+msgstr "Ное"
+
+msgid "Dec"
+msgstr "Дек"
+
+# Weekdays (Full)
+msgid "Sunday"
+msgstr "Неделя"
+
+msgid "Monday"
+msgstr "Понеделник"
+
+msgid "Tuesday"
+msgstr "Вторник"
+
+msgid "Wednesday"
+msgstr "Сряда"
+
+msgid "Thursday"
+msgstr "Четвъртък"
+
+msgid "Friday"
+msgstr "Петък"
+
+msgid "Saturday"
+msgstr "Събота"
+
+# Weekdays (Short)
+msgid "Sun"
+msgstr "Нд"
+
+msgid "Mon"
+msgstr "Пн"
+
+msgid "Tue"
+msgstr "Вт"
+
+msgid "Wed"
+msgstr "Ср"
+
+msgid "Thu"
+msgstr "Чт"
+
+msgid "Fri"
+msgstr "Пт"
+
+msgid "Sat"
+msgstr "Сб"
+
+# Weekdays (Single-Letter Initials for Mini-Month)
+msgctxt "dow_sun"
+msgid "S"
+msgstr "Н"
+
+msgctxt "dow_mon"
+msgid "M"
+msgstr "П"
+
+msgctxt "dow_tue"
+msgid "T"
+msgstr "В"
+
+msgctxt "dow_wed"
+msgid "W"
+msgstr "С"
+
+msgctxt "dow_thu"
+msgid "T"
+msgstr "Ч"
+
+msgctxt "dow_fri"
+msgid "F"
+msgstr "П"
+
+msgctxt "dow_sat"
+msgid "S"
+msgstr "С"

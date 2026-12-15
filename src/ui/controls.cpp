@@ -2,6 +2,7 @@
 /// @brief Reusable interactive UI controls implementation.
 
 #include "ui/controls.hpp"
+#include "core/i18n.hpp"
 
 #include <algorithm>
 #include <chrono>
@@ -20,17 +21,20 @@ public:
 
     WidgetPtr build(BuildContext&) override {
         const auto* w = static_cast<const PillButton*>(widget());
+        auto lbl = text(w->label, TextStyle{
+            .color = w->fg,
+            .font_size = w->font_size,
+            .font_weight = w->weight,
+        });
+        lbl->text_direction = i18n::text_direction();
+
         auto body = container(ContainerProps{
             .color = hovered_ ? w->bg_hover : w->bg_normal,
             .border_radius = BorderRadius::circular(w->radius),
             .border = (w->border_col != 0) ? std::optional<Border>(Border(w->border_col, 1.0f)) : std::nullopt,
             .align = Alignment::Center,
             .padding = StyleInsets::symmetric(w->pad_v, w->pad_h),
-            .child = text(w->label, TextStyle{
-                .color = w->fg,
-                .font_size = w->font_size,
-                .font_weight = w->weight,
-            }),
+            .child = lbl,
         });
 
         auto cb = w->on_tap;
@@ -145,12 +149,14 @@ public:
 
         constexpr float kTrackPad   = 2.0f;
         constexpr float kPlateInset = 2.0f;
+        const bool rtl = i18n::is_rtl();
         const float inner_w = w->item_width * static_cast<float>(count);
         const float inner_h = w->height - 2.0f * kTrackPad;
         const float total_w = inner_w + 2.0f * kTrackPad;
 
-        const float grown_w   = w->item_width * (1.0f + plate_stretch_);
-        const float raw_x     = kTrackPad + w->item_width * plate_pos_ - (grown_w - w->item_width) * 0.5f;
+        const float visual_pos = rtl ? (static_cast<float>(count - 1) - plate_pos_) : plate_pos_;
+        const float grown_w    = w->item_width * (1.0f + plate_stretch_);
+        const float raw_x      = kTrackPad + w->item_width * visual_pos - (grown_w - w->item_width) * 0.5f;
         const float clamped_x = std::clamp(raw_x, kTrackPad, kTrackPad + inner_w - grown_w);
         const float plate_x   = clamped_x + kPlateInset;
         const float plate_y   = kTrackPad + kPlateInset;
@@ -176,15 +182,17 @@ public:
         for (int i = 0; i < count; ++i) {
             const bool is_pressed = (pressed_idx_ == i);
             const Color lbl_col = is_pressed ? t.control_text_pressed : t.text;
+            auto lbl_txt = text(w->items[static_cast<size_t>(i)], TextStyle{
+                .color = lbl_col,
+                .font_size = 12.0f,
+                .font_weight = FontWeight::Medium,
+            });
+            lbl_txt->text_direction = i18n::text_direction();
             auto lbl_box = container(ContainerProps{
                 .align = Alignment::Center,
                 .width = StyleValue::point(w->item_width),
                 .height = StyleValue::point(inner_h),
-                .child = text(w->items[static_cast<size_t>(i)], TextStyle{
-                    .color = lbl_col,
-                    .font_size = 12.0f,
-                    .font_weight = FontWeight::Medium,
-                }),
+                .child = lbl_txt,
             });
 
             auto cb = w->on_selected;
@@ -206,6 +214,9 @@ public:
                 if (cb) cb(i);
             };
             seg_labels.push_back(std::make_shared<GestureDetector>(gp));
+        }
+        if (rtl) {
+            std::reverse(seg_labels.begin(), seg_labels.end());
         }
 
         PositionedProps labels_pos_props;

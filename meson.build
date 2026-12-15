@@ -31,5 +31,13 @@ executable('calendar',
   include_directories : include_directories('src'),
   cpp_args : cal_args,
   dependencies : cal_deps,
-  install : false,
+  install : true,
+)
+
+install_data('calendar.desktop',
+  install_dir : get_option('datadir') / 'applications',
+)
+
+install_subdir('locales',
+  install_dir : get_option('datadir') / 'calendar',
 )

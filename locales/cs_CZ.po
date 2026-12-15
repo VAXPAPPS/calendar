@@ -1,0 +1,321 @@
+# Calendar — Czech Translation (cs_CZ)
+msgid ""
+msgstr ""
+"Project-Id-Version: calendar 0.1.0\n"
+"Language: cs_CZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+# Application & Window / Global Menu
+msgid "Calendar"
+msgstr "Kalendář"
+
+msgid "New Event..."
+msgstr "Nová událost..."
+
+msgid "Go to Today"
+msgstr "Přejít na dnešek"
+
+msgid "Quit"
+msgstr "Ukončit"
+
+msgid "View"
+msgstr "Zobrazit"
+
+msgid "By Day"
+msgstr "Podle dne"
+
+msgid "By Week"
+msgstr "Podle týdne"
+
+msgid "By Month"
+msgstr "Podle měsíce"
+
+msgid "By Year"
+msgstr "Podle roku"
+
+msgid "Previous"
+msgstr "Předchozí"
+
+msgid "Next"
+msgstr "Další"
+
+msgid "Show Sidebar"
+msgstr "Zobrazit postranní panel"
+
+msgid "Theme: System"
+msgstr "Motiv: Systémový"
+
+msgid "Theme: Light"
+msgstr "Motiv: Světlý"
+
+msgid "Theme: Dark"
+msgstr "Motiv: Tmavý"
+
+msgid "Theme: Live Monet"
+msgstr "Motiv: Živý Monet"
+
+# Header & View Switcher
+msgid "Today"
+msgstr "Dnes"
+
+msgid "Day"
+msgstr "Den"
+
+msgid "Week"
+msgstr "Týden"
+
+msgid "Month"
+msgstr "Měsíc"
+
+msgid "Year"
+msgstr "Rok"
+
+msgid "+ Event"
+msgstr "+ Událost"
+
+# Sidebar & Views
+msgid "Calendars"
+msgstr "Kalendáře"
+
+msgid "Upcoming"
+msgstr "Nadcházející"
+
+msgid "No upcoming events"
+msgstr "Žádné nadcházející události"
+
+msgid "All Day"
+msgstr "Celý den"
+
+msgid "+{count} more"
+msgstr "+{count} další"
+
+msgid "No events scheduled"
+msgstr "Žádné naplánované události"
+
+msgid "Click \"+ Event\" in the header to schedule something for this day."
+msgstr "Kliknutím na \"+ Událost\" v záhlaví naplánujete událost na tento den."
+
+msgid "Edit"
+msgstr "Upravit"
+
+msgid "Delete"
+msgstr "Smazat"
+
+# Event Dialogs
+msgid "No notes added for this event."
+msgstr "K této události nebyly přidány žádné poznámky."
+
+msgid "Close"
+msgstr "Zavřít"
+
+msgid "Notes"
+msgstr "Poznámky"
+
+msgid "Event title (e.g. Team Standup)"
+msgstr "Název události (např. Týmová porada)"
+
+msgid "Notes, agenda, or details..."
+msgstr "Poznámky, program nebo podrobnosti..."
+
+msgid "Cancel"
+msgstr "Zrušit"
+
+msgid "Save Changes"
+msgstr "Uložit změny"
+
+msgid "Add Event"
+msgstr "Přidat událost"
+
+msgid "New Event"
+msgstr "Nová událost"
+
+msgid "Edit Event"
+msgstr "Upravit událost"
+
+msgid "Time"
+msgstr "Čas"
+
+# Date & Time Formats
+msgid "{start_month} {start_day} – {end_month} {end_day}, {year}"
+msgstr "{start_day}. {start_month} – {end_day}. {end_month} {year}"
+
+msgid "{weekday}, {month} {day}, {year}"
+msgstr "{weekday}, {day}. {month} {year}"
+
+msgid "{month} {year}"
+msgstr "{month} {year}"
+
+msgid "{month} {day} · {time}"
+msgstr "{day}. {month} · {time}"
+
+msgid "{time} · {category}"
+msgstr "{time} · {category}"
+
+msgid "AM"
+msgstr "dop."
+
+msgid "PM"
+msgstr "odp."
+
+# Categories
+msgid "Personal"
+msgstr "Osobní"
+
+msgid "Work"
+msgstr "Práce"
+
+msgid "Family"
+msgstr "Rodina"
+
+msgid "Health"
+msgstr "Zdraví"
+
+msgid "Other"
+msgstr "Ostatní"
+
+# Months (Full)
+msgid "January"
+msgstr "Leden"
+
+msgid "February"
+msgstr "Únor"
+
+msgid "March"
+msgstr "Březen"
+
+msgid "April"
+msgstr "Duben"
+
+msgid "May"
+msgstr "Květen"
+
+msgid "June"
+msgstr "Červen"
+
+msgid "July"
+msgstr "Červenec"
+
+msgid "August"
+msgstr "Srpen"
+
+msgid "September"
+msgstr "Září"
+
+msgid "October"
+msgstr "Říjen"
+
+msgid "November"
+msgstr "Listopad"
+
+msgid "December"
+msgstr "Prosinec"
+
+# Months (Short)
+msgid "Jan"
+msgstr "Led"
+
+msgid "Feb"
+msgstr "Úno"
+
+msgid "Mar"
+msgstr "Bře"
+
+msgid "Apr"
+msgstr "Dub"
+
+msgid "Jun"
+msgstr "Čvn"
+
+msgid "Jul"
+msgstr "Čvc"
+
+msgid "Aug"
+msgstr "Srp"
+
+msgid "Sep"
+msgstr "Zář"
+
+msgid "Oct"
+msgstr "Říj"
+
+msgid "Nov"
+msgstr "Lis"
+
+msgid "Dec"
+msgstr "Pro"
+
+# Weekdays (Full)
+msgid "Sunday"
+msgstr "Neděle"
+
+msgid "Monday"
+msgstr "Pondělí"
+
+msgid "Tuesday"
+msgstr "Úterý"
+
+msgid "Wednesday"
+msgstr "Středa"
+
+msgid "Thursday"
+msgstr "Čtvrtek"
+
+msgid "Friday"
+msgstr "Pátek"
+
+msgid "Saturday"
+msgstr "Sobota"
+
+# Weekdays (Short)
+msgid "Sun"
+msgstr "Ne"
+
+msgid "Mon"
+msgstr "Po"
+
+msgid "Tue"
+msgstr "Út"
+
+msgid "Wed"
+msgstr "St"
+
+msgid "Thu"
+msgstr "Čt"
+
+msgid "Fri"
+msgstr "Pá"
+
+msgid "Sat"
+msgstr "So"
+
+# Weekdays (Single-Letter Initials for Mini-Month)
+msgctxt "dow_sun"
+msgid "S"
+msgstr "N"
+
+msgctxt "dow_mon"
+msgid "M"
+msgstr "P"
+
+msgctxt "dow_tue"
+msgid "T"
+msgstr "Ú"
+
+msgctxt "dow_wed"
+msgid "W"
+msgstr "S"
+
+msgctxt "dow_thu"
+msgid "T"
+msgstr "Č"
+
+msgctxt "dow_fri"
+msgid "F"
+msgstr "P"
+
+msgctxt "dow_sat"
+msgid "S"
+msgstr "S"

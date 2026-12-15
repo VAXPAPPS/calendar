@@ -1,0 +1,321 @@
+# Calendar — Norwegian Bokmål Translation (nb_NO)
+msgid ""
+msgstr ""
+"Project-Id-Version: calendar 0.1.0\n"
+"Language: nb_NO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window / Global Menu
+msgid "Calendar"
+msgstr "Kalender"
+
+msgid "New Event..."
+msgstr "Ny hendelse..."
+
+msgid "Go to Today"
+msgstr "Gå til i dag"
+
+msgid "Quit"
+msgstr "Avslutt"
+
+msgid "View"
+msgstr "Vis"
+
+msgid "By Day"
+msgstr "Etter dag"
+
+msgid "By Week"
+msgstr "Etter uke"
+
+msgid "By Month"
+msgstr "Etter måned"
+
+msgid "By Year"
+msgstr "Etter år"
+
+msgid "Previous"
+msgstr "Forrige"
+
+msgid "Next"
+msgstr "Neste"
+
+msgid "Show Sidebar"
+msgstr "Vis sidestolpe"
+
+msgid "Theme: System"
+msgstr "Tema: System"
+
+msgid "Theme: Light"
+msgstr "Tema: Lyst"
+
+msgid "Theme: Dark"
+msgstr "Tema: Mørkt"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Live Monet"
+
+# Header & View Switcher
+msgid "Today"
+msgstr "I dag"
+
+msgid "Day"
+msgstr "Dag"
+
+msgid "Week"
+msgstr "Uke"
+
+msgid "Month"
+msgstr "Måned"
+
+msgid "Year"
+msgstr "År"
+
+msgid "+ Event"
+msgstr "+ Hendelse"
+
+# Sidebar & Views
+msgid "Calendars"
+msgstr "Kalendere"
+
+msgid "Upcoming"
+msgstr "Kommende"
+
+msgid "No upcoming events"
+msgstr "Ingen kommende hendelser"
+
+msgid "All Day"
+msgstr "Hele dagen"
+
+msgid "+{count} more"
+msgstr "+{count} flere"
+
+msgid "No events scheduled"
+msgstr "Ingen planlagte hendelser"
+
+msgid "Click \"+ Event\" in the header to schedule something for this day."
+msgstr "Klikk på \"+ Hendelse\" i toppteksten for å planlegge noe for denne dagen."
+
+msgid "Edit"
+msgstr "Rediger"
+
+msgid "Delete"
+msgstr "Slett"
+
+# Event Dialogs
+msgid "No notes added for this event."
+msgstr "Ingen notater lagt til for denne hendelsen."
+
+msgid "Close"
+msgstr "Lukk"
+
+msgid "Notes"
+msgstr "Notater"
+
+msgid "Event title (e.g. Team Standup)"
+msgstr "Tittel på hendelse (f.eks. Teammøte)"
+
+msgid "Notes, agenda, or details..."
+msgstr "Notater, agenda eller detaljer..."
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgid "Save Changes"
+msgstr "Lagre endringer"
+
+msgid "Add Event"
+msgstr "Legg til hendelse"
+
+msgid "New Event"
+msgstr "Ny hendelse"
+
+msgid "Edit Event"
+msgstr "Rediger hendelse"
+
+msgid "Time"
+msgstr "Tid"
+
+# Date & Time Formats
+msgid "{start_month} {start_day} – {end_month} {end_day}, {year}"
+msgstr "{start_day}. {start_month} – {end_day}. {end_month} {year}"
+
+msgid "{weekday}, {month} {day}, {year}"
+msgstr "{weekday} {day}. {month} {year}"
+
+msgid "{month} {year}"
+msgstr "{month} {year}"
+
+msgid "{month} {day} · {time}"
+msgstr "{day}. {month} · {time}"
+
+msgid "{time} · {category}"
+msgstr "{time} · {category}"
+
+msgid "AM"
+msgstr "a.m."
+
+msgid "PM"
+msgstr "p.m."
+
+# Categories
+msgid "Personal"
+msgstr "Personlig"
+
+msgid "Work"
+msgstr "Arbeid"
+
+msgid "Family"
+msgstr "Familie"
+
+msgid "Health"
+msgstr "Helse"
+
+msgid "Other"
+msgstr "Annet"
+
+# Months (Full)
+msgid "January"
+msgstr "Januar"
+
+msgid "February"
+msgstr "Februar"
+
+msgid "March"
+msgstr "Mars"
+
+msgid "April"
+msgstr "April"
+
+msgid "May"
+msgstr "Mai"
+
+msgid "June"
+msgstr "Juni"
+
+msgid "July"
+msgstr "Juli"
+
+msgid "August"
+msgstr "August"
+
+msgid "September"
+msgstr "September"
+
+msgid "October"
+msgstr "Oktober"
+
+msgid "November"
+msgstr "November"
+
+msgid "December"
+msgstr "Desember"
+
+# Months (Short)
+msgid "Jan"
+msgstr "Jan"
+
+msgid "Feb"
+msgstr "Feb"
+
+msgid "Mar"
+msgstr "Mar"
+
+msgid "Apr"
+msgstr "Apr"
+
+msgid "Jun"
+msgstr "Jun"
+
+msgid "Jul"
+msgstr "Jul"
+
+msgid "Aug"
+msgstr "Aug"
+
+msgid "Sep"
+msgstr "Sep"
+
+msgid "Oct"
+msgstr "Okt"
+
+msgid "Nov"
+msgstr "Nov"
+
+msgid "Dec"
+msgstr "Des"
+
+# Weekdays (Full)
+msgid "Sunday"
+msgstr "Søndag"
+
+msgid "Monday"
+msgstr "Mandag"
+
+msgid "Tuesday"
+msgstr "Tirsdag"
+
+msgid "Wednesday"
+msgstr "Onsdag"
+
+msgid "Thursday"
+msgstr "Torsdag"
+
+msgid "Friday"
+msgstr "Fredag"
+
+msgid "Saturday"
+msgstr "Lørdag"
+
+# Weekdays (Short)
+msgid "Sun"
+msgstr "Søn"
+
+msgid "Mon"
+msgstr "Man"
+
+msgid "Tue"
+msgstr "Tir"
+
+msgid "Wed"
+msgstr "Ons"
+
+msgid "Thu"
+msgstr "Tor"
+
+msgid "Fri"
+msgstr "Fre"
+
+msgid "Sat"
+msgstr "Lør"
+
+# Weekdays (Single-Letter Initials for Mini-Month)
+msgctxt "dow_sun"
+msgid "S"
+msgstr "S"
+
+msgctxt "dow_mon"
+msgid "M"
+msgstr "M"
+
+msgctxt "dow_tue"
+msgid "T"
+msgstr "T"
+
+msgctxt "dow_wed"
+msgid "W"
+msgstr "O"
+
+msgctxt "dow_thu"
+msgid "T"
+msgstr "T"
+
+msgctxt "dow_fri"
+msgid "F"
+msgstr "F"
+
+msgctxt "dow_sat"
+msgid "S"
+msgstr "L"

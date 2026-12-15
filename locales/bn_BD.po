@@ -1,0 +1,321 @@
+# Calendar — Bengali Translation (bn_BD)
+msgid ""
+msgstr ""
+"Project-Id-Version: calendar 0.1.0\n"
+"Language: bn_BD\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window / Global Menu
+msgid "Calendar"
+msgstr "ক্যালেন্ডার"
+
+msgid "New Event..."
+msgstr "নতুন ইভেন্ট..."
+
+msgid "Go to Today"
+msgstr "আজকে যান"
+
+msgid "Quit"
+msgstr "প্রস্থান"
+
+msgid "View"
+msgstr "দৃশ্য"
+
+msgid "By Day"
+msgstr "দিন অনুযায়ী"
+
+msgid "By Week"
+msgstr "সপ্তাহ অনুযায়ী"
+
+msgid "By Month"
+msgstr "মাস অনুযায়ী"
+
+msgid "By Year"
+msgstr "বছর অনুযায়ী"
+
+msgid "Previous"
+msgstr "পূর্ববর্তী"
+
+msgid "Next"
+msgstr "পরবর্তী"
+
+msgid "Show Sidebar"
+msgstr "সাইডবার দেখান"
+
+msgid "Theme: System"
+msgstr "থিম: সিস্টেম"
+
+msgid "Theme: Light"
+msgstr "থিম: হালকা"
+
+msgid "Theme: Dark"
+msgstr "থিম: গাঢ়"
+
+msgid "Theme: Live Monet"
+msgstr "থিম: লাইভ মনেট"
+
+# Header & View Switcher
+msgid "Today"
+msgstr "আজ"
+
+msgid "Day"
+msgstr "দিন"
+
+msgid "Week"
+msgstr "সপ্তাহ"
+
+msgid "Month"
+msgstr "মাস"
+
+msgid "Year"
+msgstr "বছর"
+
+msgid "+ Event"
+msgstr "+ ইভেন্ট"
+
+# Sidebar & Views
+msgid "Calendars"
+msgstr "ক্যালেন্ডারসমূহ"
+
+msgid "Upcoming"
+msgstr "আসন্ন"
+
+msgid "No upcoming events"
+msgstr "কোনো আসন্ন ইভেন্ট নেই"
+
+msgid "All Day"
+msgstr "সারা দিন"
+
+msgid "+{count} more"
+msgstr "+{count}টি আরও"
+
+msgid "No events scheduled"
+msgstr "কোনো ইভেন্ট নির্ধারিত নেই"
+
+msgid "Click \"+ Event\" in the header to schedule something for this day."
+msgstr "এই দিনের জন্য কিছু নির্ধারণ করতে শিরোনামের \"+ ইভেন্ট\"-এ ক্লিক করুন।"
+
+msgid "Edit"
+msgstr "সম্পাদনা"
+
+msgid "Delete"
+msgstr "মুছুন"
+
+# Event Dialogs
+msgid "No notes added for this event."
+msgstr "এই ইভেন্টের জন্য কোনো নোট যোগ করা হয়নি।"
+
+msgid "Close"
+msgstr "বন্ধ করুন"
+
+msgid "Notes"
+msgstr "নোট"
+
+msgid "Event title (e.g. Team Standup)"
+msgstr "ইভেন্টের শিরোনাম (যেমন: টিম মিটিং)"
+
+msgid "Notes, agenda, or details..."
+msgstr "নোট, আলোচ্যসূচি বা বিবরণ..."
+
+msgid "Cancel"
+msgstr "বাতিল"
+
+msgid "Save Changes"
+msgstr "পরিবর্তন সংরক্ষণ করুন"
+
+msgid "Add Event"
+msgstr "ইভেন্ট যোগ করুন"
+
+msgid "New Event"
+msgstr "নতুন ইভেন্ট"
+
+msgid "Edit Event"
+msgstr "ইভেন্ট সম্পাদনা"
+
+msgid "Time"
+msgstr "সময়"
+
+# Date & Time Formats
+msgid "{start_month} {start_day} – {end_month} {end_day}, {year}"
+msgstr "{start_day} {start_month} – {end_day} {end_month}, {year}"
+
+msgid "{weekday}, {month} {day}, {year}"
+msgstr "{weekday}, {day} {month}, {year}"
+
+msgid "{month} {year}"
+msgstr "{month} {year}"
+
+msgid "{month} {day} · {time}"
+msgstr "{day} {month} · {time}"
+
+msgid "{time} · {category}"
+msgstr "{time} · {category}"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+# Categories
+msgid "Personal"
+msgstr "ব্যক্তিগত"
+
+msgid "Work"
+msgstr "কাজ"
+
+msgid "Family"
+msgstr "পরিবার"
+
+msgid "Health"
+msgstr "স্বাস্থ্য"
+
+msgid "Other"
+msgstr "অন্যান্য"
+
+# Months (Full)
+msgid "January"
+msgstr "জানুয়ারি"
+
+msgid "February"
+msgstr "ফেব্রুয়ারি"
+
+msgid "March"
+msgstr "মার্চ"
+
+msgid "April"
+msgstr "এপ্রিল"
+
+msgid "May"
+msgstr "মে"
+
+msgid "June"
+msgstr "জুন"
+
+msgid "July"
+msgstr "জুলাই"
+
+msgid "August"
+msgstr "আগস্ট"
+
+msgid "September"
+msgstr "সেপ্টেম্বর"
+
+msgid "October"
+msgstr "অক্টোবর"
+
+msgid "November"
+msgstr "নভেম্বর"
+
+msgid "December"
+msgstr "ডিসেম্বর"
+
+# Months (Short)
+msgid "Jan"
+msgstr "জানু"
+
+msgid "Feb"
+msgstr "ফেব্রু"
+
+msgid "Mar"
+msgstr "মার্চ"
+
+msgid "Apr"
+msgstr "এপ্রি"
+
+msgid "Jun"
+msgstr "জুন"
+
+msgid "Jul"
+msgstr "জুলা"
+
+msgid "Aug"
+msgstr "আগ"
+
+msgid "Sep"
+msgstr "সেপ্টে"
+
+msgid "Oct"
+msgstr "অক্টো"
+
+msgid "Nov"
+msgstr "নভে"
+
+msgid "Dec"
+msgstr "ডিসে"
+
+# Weekdays (Full)
+msgid "Sunday"
+msgstr "রবিবার"
+
+msgid "Monday"
+msgstr "সোমবার"
+
+msgid "Tuesday"
+msgstr "মঙ্গলবার"
+
+msgid "Wednesday"
+msgstr "বুধবার"
+
+msgid "Thursday"
+msgstr "বৃহস্পতিবার"
+
+msgid "Friday"
+msgstr "শুক্রবার"
+
+msgid "Saturday"
+msgstr "শনিবার"
+
+# Weekdays (Short)
+msgid "Sun"
+msgstr "রবি"
+
+msgid "Mon"
+msgstr "সোম"
+
+msgid "Tue"
+msgstr "মঙ্গল"
+
+msgid "Wed"
+msgstr "বুধ"
+
+msgid "Thu"
+msgstr "বৃহ"
+
+msgid "Fri"
+msgstr "শুক্র"
+
+msgid "Sat"
+msgstr "শনি"
+
+# Weekdays (Single-Letter Initials for Mini-Month)
+msgctxt "dow_sun"
+msgid "S"
+msgstr "র"
+
+msgctxt "dow_mon"
+msgid "M"
+msgstr "সো"
+
+msgctxt "dow_tue"
+msgid "T"
+msgstr "ম"
+
+msgctxt "dow_wed"
+msgid "W"
+msgstr "বু"
+
+msgctxt "dow_thu"
+msgid "T"
+msgstr "বৃ"
+
+msgctxt "dow_fri"
+msgid "F"
+msgstr "শু"
+
+msgctxt "dow_sat"
+msgid "S"
+msgstr "শ"

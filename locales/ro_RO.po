@@ -1,0 +1,321 @@
+# Calendar — Romanian Translation (ro_RO)
+msgid ""
+msgstr ""
+"Project-Id-Version: calendar 0.1.0\n"
+"Language: ro_RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100>0 && n%100<20)) ? 1 : 2);\n"
+
+# Application & Window / Global Menu
+msgid "Calendar"
+msgstr "Calendar"
+
+msgid "New Event..."
+msgstr "Eveniment nou..."
+
+msgid "Go to Today"
+msgstr "Mergi la astăzi"
+
+msgid "Quit"
+msgstr "Ieșire"
+
+msgid "View"
+msgstr "Vizualizare"
+
+msgid "By Day"
+msgstr "Pe zi"
+
+msgid "By Week"
+msgstr "Pe săptămână"
+
+msgid "By Month"
+msgstr "Pe lună"
+
+msgid "By Year"
+msgstr "Pe an"
+
+msgid "Previous"
+msgstr "Anterior"
+
+msgid "Next"
+msgstr "Următor"
+
+msgid "Show Sidebar"
+msgstr "Afișează bara laterală"
+
+msgid "Theme: System"
+msgstr "Temă: Sistem"
+
+msgid "Theme: Light"
+msgstr "Temă: Luminoasă"
+
+msgid "Theme: Dark"
+msgstr "Temă: Întunecată"
+
+msgid "Theme: Live Monet"
+msgstr "Temă: Monet dinamic"
+
+# Header & View Switcher
+msgid "Today"
+msgstr "Astăzi"
+
+msgid "Day"
+msgstr "Zi"
+
+msgid "Week"
+msgstr "Săptămână"
+
+msgid "Month"
+msgstr "Lună"
+
+msgid "Year"
+msgstr "An"
+
+msgid "+ Event"
+msgstr "+ Eveniment"
+
+# Sidebar & Views
+msgid "Calendars"
+msgstr "Calendare"
+
+msgid "Upcoming"
+msgstr "Urmează"
+
+msgid "No upcoming events"
+msgstr "Niciun eveniment viitor"
+
+msgid "All Day"
+msgstr "Toată ziua"
+
+msgid "+{count} more"
+msgstr "+{count} în plus"
+
+msgid "No events scheduled"
+msgstr "Niciun eveniment programat"
+
+msgid "Click \"+ Event\" in the header to schedule something for this day."
+msgstr "Faceți clic pe \"+ Eveniment\" în antet pentru a programa ceva pentru această zi."
+
+msgid "Edit"
+msgstr "Editează"
+
+msgid "Delete"
+msgstr "Șterge"
+
+# Event Dialogs
+msgid "No notes added for this event."
+msgstr "Nicio notă adăugată pentru acest eveniment."
+
+msgid "Close"
+msgstr "Închide"
+
+msgid "Notes"
+msgstr "Note"
+
+msgid "Event title (e.g. Team Standup)"
+msgstr "Titlul evenimentului (ex. Ședință de echipă)"
+
+msgid "Notes, agenda, or details..."
+msgstr "Note, agendă sau detalii..."
+
+msgid "Cancel"
+msgstr "Anulează"
+
+msgid "Save Changes"
+msgstr "Salvează modificările"
+
+msgid "Add Event"
+msgstr "Adaugă eveniment"
+
+msgid "New Event"
+msgstr "Eveniment nou"
+
+msgid "Edit Event"
+msgstr "Editează evenimentul"
+
+msgid "Time"
+msgstr "Oră"
+
+# Date & Time Formats
+msgid "{start_month} {start_day} – {end_month} {end_day}, {year}"
+msgstr "{start_day} {start_month} – {end_day} {end_month} {year}"
+
+msgid "{weekday}, {month} {day}, {year}"
+msgstr "{weekday}, {day} {month} {year}"
+
+msgid "{month} {year}"
+msgstr "{month} {year}"
+
+msgid "{month} {day} · {time}"
+msgstr "{day} {month} · {time}"
+
+msgid "{time} · {category}"
+msgstr "{time} · {category}"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+# Categories
+msgid "Personal"
+msgstr "Personal"
+
+msgid "Work"
+msgstr "Serviciu"
+
+msgid "Family"
+msgstr "Familie"
+
+msgid "Health"
+msgstr "Sănătate"
+
+msgid "Other"
+msgstr "Altele"
+
+# Months (Full)
+msgid "January"
+msgstr "ianuarie"
+
+msgid "February"
+msgstr "februarie"
+
+msgid "March"
+msgstr "martie"
+
+msgid "April"
+msgstr "aprilie"
+
+msgid "May"
+msgstr "mai"
+
+msgid "June"
+msgstr "iunie"
+
+msgid "July"
+msgstr "iulie"
+
+msgid "August"
+msgstr "august"
+
+msgid "September"
+msgstr "septembrie"
+
+msgid "October"
+msgstr "octombrie"
+
+msgid "November"
+msgstr "noiembrie"
+
+msgid "December"
+msgstr "decembrie"
+
+# Months (Short)
+msgid "Jan"
+msgstr "ian"
+
+msgid "Feb"
+msgstr "feb"
+
+msgid "Mar"
+msgstr "mar"
+
+msgid "Apr"
+msgstr "apr"
+
+msgid "Jun"
+msgstr "iun"
+
+msgid "Jul"
+msgstr "iul"
+
+msgid "Aug"
+msgstr "aug"
+
+msgid "Sep"
+msgstr "sep"
+
+msgid "Oct"
+msgstr "oct"
+
+msgid "Nov"
+msgstr "nov"
+
+msgid "Dec"
+msgstr "dec"
+
+# Weekdays (Full)
+msgid "Sunday"
+msgstr "duminică"
+
+msgid "Monday"
+msgstr "luni"
+
+msgid "Tuesday"
+msgstr "marți"
+
+msgid "Wednesday"
+msgstr "miercuri"
+
+msgid "Thursday"
+msgstr "joi"
+
+msgid "Friday"
+msgstr "vineri"
+
+msgid "Saturday"
+msgstr "sâmbătă"
+
+# Weekdays (Short)
+msgid "Sun"
+msgstr "dum"
+
+msgid "Mon"
+msgstr "lun"
+
+msgid "Tue"
+msgstr "mar"
+
+msgid "Wed"
+msgstr "mie"
+
+msgid "Thu"
+msgstr "joi"
+
+msgid "Fri"
+msgstr "vin"
+
+msgid "Sat"
+msgstr "sâm"
+
+# Weekdays (Single-Letter Initials for Mini-Month)
+msgctxt "dow_sun"
+msgid "S"
+msgstr "D"
+
+msgctxt "dow_mon"
+msgid "M"
+msgstr "L"
+
+msgctxt "dow_tue"
+msgid "T"
+msgstr "M"
+
+msgctxt "dow_wed"
+msgid "W"
+msgstr "M"
+
+msgctxt "dow_thu"
+msgid "T"
+msgstr "J"
+
+msgctxt "dow_fri"
+msgid "F"
+msgstr "V"
+
+msgctxt "dow_sat"
+msgid "S"
+msgstr "S"

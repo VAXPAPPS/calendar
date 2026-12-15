@@ -1,0 +1,322 @@
+# Calendar — Arabic Translation (ar)
+msgid ""
+msgstr ""
+"Project-Id-Version: calendar 0.1.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+# Application & Window / Global Menu
+msgid "Calendar"
+msgstr "التقويم"
+
+msgid "New Event..."
+msgstr "حدث جديد..."
+
+msgid "Go to Today"
+msgstr "الانتقال إلى اليوم"
+
+msgid "Quit"
+msgstr "إنهاء"
+
+msgid "View"
+msgstr "عرض"
+
+msgid "By Day"
+msgstr "حسب اليوم"
+
+msgid "By Week"
+msgstr "حسب الأسبوع"
+
+msgid "By Month"
+msgstr "حسب الشهر"
+
+msgid "By Year"
+msgstr "حسب السنة"
+
+msgid "Previous"
+msgstr "السابق"
+
+msgid "Next"
+msgstr "التالي"
+
+msgid "Show Sidebar"
+msgstr "إظهار الشريط الجانبي"
+
+msgid "Theme: System"
+msgstr "السمة: النظام"
+
+msgid "Theme: Light"
+msgstr "السمة: فاتح"
+
+msgid "Theme: Dark"
+msgstr "السمة: داكن"
+
+msgid "Theme: Live Monet"
+msgstr "السمة: ديناميكي"
+
+# Header & View Switcher
+msgid "Today"
+msgstr "اليوم"
+
+msgid "Day"
+msgstr "يوم"
+
+msgid "Week"
+msgstr "أسبوع"
+
+msgid "Month"
+msgstr "شهر"
+
+msgid "Year"
+msgstr "سنة"
+
+msgid "+ Event"
+msgstr "+ حدث"
+
+# Sidebar & Views
+msgid "Calendars"
+msgstr "التقاويم"
+
+msgid "Upcoming"
+msgstr "القادمة"
+
+msgid "No upcoming events"
+msgstr "لا توجد أحداث قادمة"
+
+msgid "All Day"
+msgstr "طوال اليوم"
+
+msgid "+{count} more"
+msgstr "+{count} المزيد"
+
+msgid "No events scheduled"
+msgstr "لا توجد أحداث مجدولة"
+
+msgid "Click \"+ Event\" in the header to schedule something for this day."
+msgstr "انقر على \"+ حدث\" في الشريط العلوي لجدولة حدث لهذا اليوم."
+
+msgid "Edit"
+msgstr "تعديل"
+
+msgid "Delete"
+msgstr "حذف"
+
+# Event Dialogs
+msgid "No notes added for this event."
+msgstr "لا توجد ملاحظات مضافة لهذا الحدث."
+
+msgid "Close"
+msgstr "إغلاق"
+
+msgid "Notes"
+msgstr "ملاحظات"
+
+msgid "Event title (e.g. Team Standup)"
+msgstr "عنوان الحدث (مثال: اجتماع الفريق)"
+
+msgid "Notes, agenda, or details..."
+msgstr "الملاحظات أو جدول الأعمال أو التفاصيل..."
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Save Changes"
+msgstr "حفظ التغييرات"
+
+msgid "Add Event"
+msgstr "إضافة حدث"
+
+msgid "New Event"
+msgstr "حدث جديد"
+
+msgid "Edit Event"
+msgstr "تعديل الحدث"
+
+msgid "Time"
+msgstr "الوقت"
+
+# Date & Time Formats
+msgid "{start_month} {start_day} – {end_month} {end_day}, {year}"
+msgstr "{start_day} {start_month} – {end_day} {end_month}، {year}"
+
+msgid "{weekday}, {month} {day}, {year}"
+msgstr "{weekday}، {day} {month} {year}"
+
+msgid "{month} {year}"
+msgstr "{month} {year}"
+
+msgid "{month} {day} · {time}"
+msgstr "{day} {month} · {time}"
+
+msgid "{time} · {category}"
+msgstr "{time} · {category}"
+
+msgid "AM"
+msgstr "ص"
+
+msgid "PM"
+msgstr "م"
+
+# Categories
+msgid "Personal"
+msgstr "شخصي"
+
+msgid "Work"
+msgstr "عمل"
+
+msgid "Family"
+msgstr "عائلي"
+
+msgid "Health"
+msgstr "صحة"
+
+msgid "Other"
+msgstr "أخرى"
+
+# Months (Full)
+msgid "January"
+msgstr "يناير"
+
+msgid "February"
+msgstr "فبراير"
+
+msgid "March"
+msgstr "مارس"
+
+msgid "April"
+msgstr "أبريل"
+
+msgid "May"
+msgstr "مايو"
+
+msgid "June"
+msgstr "يونيو"
+
+msgid "July"
+msgstr "يوليو"
+
+msgid "August"
+msgstr "أغسطس"
+
+msgid "September"
+msgstr "سبتمبر"
+
+msgid "October"
+msgstr "أكتوبر"
+
+msgid "November"
+msgstr "نوفمبر"
+
+msgid "December"
+msgstr "ديسمبر"
+
+# Months (Short)
+msgid "Jan"
+msgstr "يناير"
+
+msgid "Feb"
+msgstr "فبراير"
+
+msgid "Mar"
+msgstr "مارس"
+
+msgid "Apr"
+msgstr "أبريل"
+
+msgid "Jun"
+msgstr "يونيو"
+
+msgid "Jul"
+msgstr "يوليو"
+
+msgid "Aug"
+msgstr "أغسطس"
+
+msgid "Sep"
+msgstr "سبتمبر"
+
+msgid "Oct"
+msgstr "أكتوبر"
+
+msgid "Nov"
+msgstr "نوفمبر"
+
+msgid "Dec"
+msgstr "ديسمبر"
+
+# Weekdays (Full)
+msgid "Sunday"
+msgstr "الأحد"
+
+msgid "Monday"
+msgstr "الإثنين"
+
+msgid "Tuesday"
+msgstr "الثلاثاء"
+
+msgid "Wednesday"
+msgstr "الأربعاء"
+
+msgid "Thursday"
+msgstr "الخميس"
+
+msgid "Friday"
+msgstr "الجمعة"
+
+msgid "Saturday"
+msgstr "السبت"
+
+# Weekdays (Short)
+msgid "Sun"
+msgstr "الأحد"
+
+msgid "Mon"
+msgstr "الإثنين"
+
+msgid "Tue"
+msgstr "الثلاثاء"
+
+msgid "Wed"
+msgstr "الأربعاء"
+
+msgid "Thu"
+msgstr "الخميس"
+
+msgid "Fri"
+msgstr "الجمعة"
+
+msgid "Sat"
+msgstr "السبت"
+
+# Weekdays (Single-Letter Initials for Mini-Month)
+msgctxt "dow_sun"
+msgid "S"
+msgstr "ح"
+
+msgctxt "dow_mon"
+msgid "M"
+msgstr "ن"
+
+msgctxt "dow_tue"
+msgid "T"
+msgstr "ث"
+
+msgctxt "dow_wed"
+msgid "W"
+msgstr "ر"
+
+msgctxt "dow_thu"
+msgid "T"
+msgstr "خ"
+
+msgctxt "dow_fri"
+msgid "F"
+msgstr "ج"
+
+msgctxt "dow_sat"
+msgid "S"
+msgstr "س"
+

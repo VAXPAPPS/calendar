@@ -3,23 +3,44 @@
 
 #include "ui/event_dialogs.hpp"
 #include "ui/controls.hpp"
+#include "core/i18n.hpp"
 
+#include <algorithm>
 #include <vector>
 
 namespace cal::ui {
 
 using namespace enki;
 
+namespace {
+
+WidgetPtr makeDirText(std::string s, TextStyle st, TextDirection dir) {
+    auto w = text(std::move(s), std::move(st));
+    w->text_direction = dir;
+    return w;
+}
+
+std::vector<WidgetPtr> maybeMirror(std::vector<WidgetPtr> items, bool rtl) {
+    if (rtl) std::reverse(items.begin(), items.end());
+    return items;
+}
+
+} // namespace
+
 WidgetPtr buildEventDetailDialog(const cal::CalendarEvent& ev, const ThemeData& t,
                                  std::function<void()> on_edit,
                                  std::function<void()> on_delete,
                                  std::function<void()> on_close) {
+    const bool rtl          = cal::i18n::is_rtl();
+    const TextDirection dir = cal::i18n::text_direction();
     const Color cc = cal::categoryColor(ev.category);
-    const std::string date_str = std::string(cal::weekdayName(cal::dayOfWeek(ev.date))) + ", " +
-                                 std::string(cal::monthName(ev.date.month)) + " " +
-                                 std::to_string(ev.date.day) + ", " +
-                                 std::to_string(ev.date.year);
-    const std::string time_str = ev.all_day ? "All Day" : cal::formatTime(ev.start_hour, ev.start_min);
+    const std::string date_str = cal::i18n::tr("{weekday}, {month} {day}, {year}", {
+        {"weekday", cal::weekdayName(cal::dayOfWeek(ev.date))},
+        {"month",   cal::monthName(ev.date.month)},
+        {"day",     std::to_string(ev.date.day)},
+        {"year",    std::to_string(ev.date.year)},
+    });
+    const std::string time_str = ev.all_day ? cal::i18n::tr("All Day") : cal::formatTime(ev.start_hour, ev.start_min);
 
     auto cat_badge = container(ContainerProps{
         .color = theme_colors::withAlpha(cc, t.is_dark ? 0.26f : 0.16f),
@@ -29,17 +50,17 @@ WidgetPtr buildEventDetailDialog(const cal::CalendarEvent& ev, const ThemeData& 
         .child = row(RowProps{
             .align_items = Align::Center,
             .gap = 6.0f,
-            .children = {
+            .children = maybeMirror({
                 container(ContainerProps{
                     .color = cc,
                     .border_radius = BorderRadius::circular(4.0f),
                     .width = 8.0f,
                     .height = 8.0f,
                 }),
-                text(std::string(cal::categoryName(ev.category)), TextStyle{
+                makeDirText(cal::categoryName(ev.category), TextStyle{
                     .color = cc, .font_size = 12.0f, .font_weight = FontWeight::SemiBold,
-                }),
-            }
+                }, dir),
+            }, rtl)
         })
     });
 
@@ -52,29 +73,29 @@ WidgetPtr buildEventDetailDialog(const cal::CalendarEvent& ev, const ThemeData& 
         .height = StyleValue::point(140.0f),
         .padding = StyleInsets::all(12.0f),
         .child = scrollView(column(ColumnProps{
-            .align_items = Align::Start,
+            .align_items = rtl ? Align::End : Align::Start,
             .width = StyleValue::percent(100.0f),
             .children = {
-                text(has_notes ? ev.notes : "No notes added for this event.", TextStyle{
+                makeDirText(has_notes ? ev.notes : cal::i18n::tr("No notes added for this event."), TextStyle{
                     .color = has_notes ? t.text : t.disabled_text,
                     .font_size = 13.5f,
                     .font_weight = FontWeight::Regular,
-                }),
+                }, dir),
             }
         })),
     });
 
     auto del_btn = std::make_shared<PillButton>(
-        "Delete", t.dialog_destructive_bg, theme_colors::withAlpha(t.destructive, 0.36f),
+        cal::i18n::tr("Delete"), t.dialog_destructive_bg, theme_colors::withAlpha(t.destructive, 0.36f),
         t.destructive, theme_colors::withAlpha(t.destructive, 0.45f),
         13.0f, 10.0f, 8.0f, 14.0f, FontWeight::SemiBold, std::move(on_delete));
 
     auto close_btn = std::make_shared<PillButton>(
-        "Close", t.muted_plate, theme_colors::withAlpha(t.text, 0.12f),
+        cal::i18n::tr("Close"), t.muted_plate, theme_colors::withAlpha(t.text, 0.12f),
         t.text, t.separator, 13.0f, 10.0f, 8.0f, 16.0f, FontWeight::Medium, std::move(on_close));
 
     auto edit_btn = std::make_shared<PillButton>(
-        "Edit", t.accent, theme_colors::tintColor(t.accent, 0x26FFFFFF),
+        cal::i18n::tr("Edit"), t.accent, theme_colors::tintColor(t.accent, 0x26FFFFFF),
         t.on_accent, 0, 13.0f, 10.0f, 8.0f, 18.0f, FontWeight::SemiBold, std::move(on_edit));
 
     auto card = container(ContainerProps{
@@ -92,24 +113,24 @@ WidgetPtr buildEventDetailDialog(const cal::CalendarEvent& ev, const ThemeData& 
                     .justify_content = Justify::SpaceBetween,
                     .align_items = Align::Center,
                     .width = StyleValue::percent(100.0f),
-                    .children = {
+                    .children = maybeMirror({
                         cat_badge,
-                        text(time_str, TextStyle{.color = t.disabled_text, .font_size = 12.5f, .font_weight = FontWeight::SemiBold}),
-                    }
+                        makeDirText(time_str, TextStyle{.color = t.disabled_text, .font_size = 12.5f, .font_weight = FontWeight::SemiBold}, dir),
+                    }, rtl)
                 }),
                 column(ColumnProps{
-                    .align_items = Align::Start,
+                    .align_items = rtl ? Align::End : Align::Start,
                     .gap = 4.0f,
                     .children = {
-                        text(ev.title, TextStyle{.color = t.text, .font_size = 20.0f, .font_weight = FontWeight::Bold}),
-                        text(date_str, TextStyle{.color = t.disabled_text, .font_size = 13.0f}),
+                        makeDirText(ev.title, TextStyle{.color = t.text, .font_size = 20.0f, .font_weight = FontWeight::Bold}, dir),
+                        makeDirText(date_str, TextStyle{.color = t.disabled_text, .font_size = 13.0f}, dir),
                     }
                 }),
                 column(ColumnProps{
-                    .align_items = Align::Start,
+                    .align_items = rtl ? Align::End : Align::Start,
                     .gap = 6.0f,
                     .children = {
-                        text("Notes", TextStyle{.color = t.disabled_text, .font_size = 12.0f, .font_weight = FontWeight::SemiBold}),
+                        makeDirText(cal::i18n::tr("Notes"), TextStyle{.color = t.disabled_text, .font_size = 12.0f, .font_weight = FontWeight::SemiBold}, dir),
                         notes_box,
                     }
                 }),
@@ -118,10 +139,10 @@ WidgetPtr buildEventDetailDialog(const cal::CalendarEvent& ev, const ThemeData& 
                     .align_items = Align::Center,
                     .width = StyleValue::percent(100.0f),
                     .margin = StyleInsets::only(4.0f, 0.0f, 0.0f, 0.0f),
-                    .children = {
+                    .children = maybeMirror({
                         del_btn,
-                        row(RowProps{.gap = 10.0f, .children = { close_btn, edit_btn }}),
-                    }
+                        row(RowProps{.gap = 10.0f, .children = maybeMirror({ close_btn, edit_btn }, rtl)}),
+                    }, rtl)
                 }),
             }
         })
@@ -159,11 +180,15 @@ public:
     WidgetPtr build(BuildContext&) override {
         const auto* w = static_cast<const EventEditorDialog*>(widget());
         const auto& t = w->theme;
+        const bool rtl          = cal::i18n::is_rtl();
+        const TextDirection dir = cal::i18n::text_direction();
 
-        std::string date_str = std::string(cal::weekdayName(cal::dayOfWeek(w->target_date))) + ", " +
-                               std::string(cal::monthName(w->target_date.month)) + " " +
-                               std::to_string(w->target_date.day) + ", " +
-                               std::to_string(w->target_date.year);
+        std::string date_str = cal::i18n::tr("{weekday}, {month} {day}, {year}", {
+            {"weekday", cal::weekdayName(cal::dayOfWeek(w->target_date))},
+            {"month",   cal::monthName(w->target_date.month)},
+            {"day",     std::to_string(w->target_date.day)},
+            {"year",    std::to_string(w->target_date.year)},
+        });
 
         auto title_input = container(ContainerProps{
             .color = theme_colors::withAlpha(t.background, t.is_dark ? 0.72f : 0.92f),
@@ -174,7 +199,7 @@ public:
             .child = std::make_shared<TextFieldWidget>(TextFieldProps{
                 .controller = title_ctrl_,
                 .style = TextStyle{.color = t.text, .font_size = 14.0f, .font_weight = FontWeight::Medium},
-                .hint_text = "Event title (e.g. Team Standup)",
+                .hint_text = cal::i18n::tr("Event title (e.g. Team Standup)"),
                 .auto_focus = true,
                 .cursor_color = t.accent,
                 .selection_color = theme_colors::withAlpha(t.accent, 0.30f),
@@ -191,22 +216,22 @@ public:
             .child = std::make_shared<TextFieldWidget>(TextFieldProps{
                 .controller = notes_ctrl_,
                 .style = TextStyle{.color = t.text, .font_size = 13.0f, .font_weight = FontWeight::Regular},
-                .hint_text = "Notes, agenda, or details...",
+                .hint_text = cal::i18n::tr("Notes, agenda, or details..."),
                 .max_lines = 4,
                 .cursor_color = t.accent,
                 .selection_color = theme_colors::withAlpha(t.accent, 0.30f),
             }),
         });
 
-        struct TimePreset { const char* label; int hour; bool all_day; };
+        struct TimePreset { int hour; bool all_day; };
         static constexpr TimePreset kPresets[] = {
-            {"All Day", 0, true}, {"9:00 AM", 9, false}, {"11:00 AM", 11, false},
-            {"2:00 PM", 14, false}, {"5:00 PM", 17, false}, {"8:00 PM", 20, false},
+            {0, true}, {9, false}, {11, false}, {14, false}, {17, false}, {20, false},
         };
         std::vector<WidgetPtr> time_pills;
         for (const auto& pr : kPresets) {
             bool active = (all_day_ && pr.all_day) || (!all_day_ && !pr.all_day && selected_hour_ == pr.hour);
-            time_pills.push_back(makeHeaderPill(pr.label, active, t, [this, pr]() {
+            std::string label = pr.all_day ? cal::i18n::tr("All Day") : cal::formatTime(pr.hour, 0);
+            time_pills.push_back(makeHeaderPill(label, active, t, [this, pr]() {
                 setState([this, pr]() {
                     all_day_ = pr.all_day;
                     if (!pr.all_day) selected_hour_ = pr.hour;
@@ -227,19 +252,19 @@ public:
                 .child = row(RowProps{
                     .align_items = Align::Center,
                     .gap = 6.0f,
-                    .children = {
+                    .children = maybeMirror({
                         container(ContainerProps{
                             .color = cc,
                             .border_radius = BorderRadius::circular(4.0f),
                             .width = 8.0f,
                             .height = 8.0f,
                         }),
-                        text(std::string(cal::categoryName(cat)), TextStyle{
+                        makeDirText(cal::categoryName(cat), TextStyle{
                             .color = active ? t.text : t.disabled_text,
                             .font_size = 12.0f,
                             .font_weight = active ? FontWeight::SemiBold : FontWeight::Medium,
-                        }),
-                    }
+                        }, dir),
+                    }, rtl)
                 })
             });
             cat_pills.push_back(makeClickBox(chip, [this, cat]() {
@@ -248,17 +273,17 @@ public:
         }
 
         auto cancel_btn = std::make_shared<PillButton>(
-            "Cancel", t.muted_plate, theme_colors::withAlpha(t.text, 0.12f),
+            cal::i18n::tr("Cancel"), t.muted_plate, theme_colors::withAlpha(t.text, 0.12f),
             t.text, t.separator, 13.0f, 10.0f, 8.0f, 16.0f, FontWeight::Medium,
             w->on_cancel);
 
         auto save_btn = std::make_shared<PillButton>(
-            w->is_editing ? "Save Changes" : "Add Event",
+            w->is_editing ? cal::i18n::tr("Save Changes") : cal::i18n::tr("Add Event"),
             t.accent, theme_colors::tintColor(t.accent, 0x26FFFFFF),
             t.on_accent, 0, 13.0f, 10.0f, 8.0f, 18.0f, FontWeight::SemiBold,
             [this, w]() {
                 std::string txt = title_ctrl_->text;
-                if (txt.empty()) txt = "New Event";
+                if (txt.empty()) txt = cal::i18n::tr("New Event");
                 if (w->on_save) w->on_save(txt, notes_ctrl_->text, selected_hour_, 0, selected_cat_, all_day_);
             });
 
@@ -274,37 +299,37 @@ public:
                 .gap = 12.0f,
                 .children = {
                     column(ColumnProps{
-                        .align_items = Align::Start,
+                        .align_items = rtl ? Align::End : Align::Start,
                         .gap = 2.0f,
                         .children = {
-                            text(w->is_editing ? "Edit Event" : "New Event",
-                                 TextStyle{.color = t.text, .font_size = 18.0f, .font_weight = FontWeight::Bold}),
-                            text(date_str, TextStyle{.color = t.disabled_text, .font_size = 12.5f}),
+                            makeDirText(w->is_editing ? cal::i18n::tr("Edit Event") : cal::i18n::tr("New Event"),
+                                 TextStyle{.color = t.text, .font_size = 18.0f, .font_weight = FontWeight::Bold}, dir),
+                            makeDirText(date_str, TextStyle{.color = t.disabled_text, .font_size = 12.5f}, dir),
                         }
                     }),
                     title_input,
                     notes_input,
                     column(ColumnProps{
-                        .align_items = Align::Start,
+                        .align_items = rtl ? Align::End : Align::Start,
                         .gap = 6.0f,
                         .children = {
-                            text("Time", TextStyle{.color = t.disabled_text, .font_size = 12.0f, .font_weight = FontWeight::SemiBold}),
-                            row(RowProps{.gap = 4.0f, .children = std::move(time_pills)}),
+                            makeDirText(cal::i18n::tr("Time"), TextStyle{.color = t.disabled_text, .font_size = 12.0f, .font_weight = FontWeight::SemiBold}, dir),
+                            row(RowProps{.gap = 4.0f, .children = maybeMirror(std::move(time_pills), rtl)}),
                         }
                     }),
                     column(ColumnProps{
-                        .align_items = Align::Start,
+                        .align_items = rtl ? Align::End : Align::Start,
                         .gap = 6.0f,
                         .children = {
-                            text("Calendar", TextStyle{.color = t.disabled_text, .font_size = 12.0f, .font_weight = FontWeight::SemiBold}),
-                            row(RowProps{.gap = 8.0f, .children = std::move(cat_pills)}),
+                            makeDirText(cal::i18n::tr("Calendar"), TextStyle{.color = t.disabled_text, .font_size = 12.0f, .font_weight = FontWeight::SemiBold}, dir),
+                            row(RowProps{.gap = 8.0f, .children = maybeMirror(std::move(cat_pills), rtl)}),
                         }
                     }),
                     row(RowProps{
-                        .justify_content = Justify::End,
+                        .justify_content = rtl ? Justify::Start : Justify::End,
                         .gap = 10.0f,
                         .margin = StyleInsets::only(6.0f, 0.0f, 0.0f, 0.0f),
-                        .children = { cancel_btn, save_btn },
+                        .children = maybeMirror({ cancel_btn, save_btn }, rtl),
                     }),
                 }
             })

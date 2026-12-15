@@ -7,6 +7,7 @@
 #include "ui/event_dialogs.hpp"
 #include "core/calendar_model.hpp"
 #include "core/global_menu_exporter.hpp"
+#include "core/i18n.hpp"
 
 #include <algorithm>
 #include <string>
@@ -18,6 +19,17 @@ using namespace enki;
 
 namespace {
 
+WidgetPtr makeDirText(std::string s, TextStyle st, TextDirection dir) {
+    auto w = text(std::move(s), std::move(st));
+    w->text_direction = dir;
+    return w;
+}
+
+std::vector<WidgetPtr> maybeMirror(std::vector<WidgetPtr> items, bool rtl) {
+    if (rtl) std::reverse(items.begin(), items.end());
+    return items;
+}
+
 class CalendarShellState : public State {
 public:
     std::shared_ptr<cal::CalendarCubit> cubit_;
@@ -25,6 +37,7 @@ public:
     int win_w_ = 1080;
     int win_h_ = 700;
     SlotId resize_slot_ = 0;
+    SlotId locale_slot_ = 0;
     size_t menu_poll_cb_ = 0;
 
     cal::GlobalMenuState buildMenuState(const cal::CalendarState& st) const {
@@ -39,6 +52,7 @@ public:
             .view_mode    = static_cast<int>(st.view_mode),
             .show_sidebar = st.show_sidebar,
             .theme_mode   = tmode,
+            .locale_tag   = cal::i18n::current_tag(),
         };
     }
 
@@ -82,6 +96,12 @@ public:
                 }
             });
         }
+        locale_slot_ = I18n::onLocaleChanged().connect([this](const Locale&) {
+            if (mounted()) {
+                setState([] {});
+            }
+        });
+
         global_menu_.start(buildMenuState(cubit_->state()));
         menu_poll_cb_ = SchedulerBinding::instance().addFrameCallback([this]() {
             if (!mounted()) return;
@@ -97,6 +117,10 @@ public:
             menu_poll_cb_ = 0;
         }
         global_menu_.stop();
+        if (locale_slot_ != 0) {
+            I18n::onLocaleChanged().disconnect(locale_slot_);
+            locale_slot_ = 0;
+        }
         if (App::instance() && resize_slot_ != 0) {
             App::instance()->window().onResize().disconnect(resize_slot_);
             resize_slot_ = 0;
@@ -105,47 +129,53 @@ public:
     }
 
     WidgetPtr buildPeriodLabel(const cal::CalendarState& st, const ThemeData& theme) const {
+        const bool rtl = cal::i18n::is_rtl();
+        const TextDirection dir = cal::i18n::text_direction();
         switch (st.view_mode) {
             case cal::ViewMode::Month:
                 return row(RowProps{
                     .align_items = Align::Baseline,
                     .gap = 5.0f,
                     .margin = StyleInsets::only(0.0f, 0.0f, 0.0f, 6.0f),
-                    .children = {
-                        text(std::string(cal::monthName(st.display_month)), TextStyle{
+                    .children = maybeMirror({
+                        makeDirText(cal::monthName(st.display_month), TextStyle{
                             .color = theme.text, .font_size = 15.0f, .font_weight = FontWeight::Bold,
-                        }),
+                        }, dir),
                         text(std::to_string(st.display_year), TextStyle{
                             .color = theme.disabled_text, .font_size = 14.5f, .font_weight = FontWeight::Light,
                         }),
-                    }
+                    }, rtl)
                 });
             case cal::ViewMode::Week: {
                 cal::Date ws = cal::startOfWeek(st.selected_date);
                 cal::Date we = cal::addDays(ws, 6);
-                std::string lbl = std::string(cal::shortMonthName(ws.month)) + " " +
-                                  std::to_string(ws.day) + " – " +
-                                  std::string(cal::shortMonthName(we.month)) + " " +
-                                  std::to_string(we.day) + ", " +
-                                  std::to_string(we.year);
+                std::string lbl = cal::i18n::tr("{start_month} {start_day} – {end_month} {end_day}, {year}", {
+                    {"start_month", cal::shortMonthName(ws.month)},
+                    {"start_day",   std::to_string(ws.day)},
+                    {"end_month",   cal::shortMonthName(we.month)},
+                    {"end_day",     std::to_string(we.day)},
+                    {"year",        std::to_string(we.year)},
+                });
                 return container(ContainerProps{
                     .margin = StyleInsets::only(0.0f, 0.0f, 0.0f, 6.0f),
-                    .child = text(lbl, TextStyle{
+                    .child = makeDirText(lbl, TextStyle{
                         .color = theme.text, .font_size = 14.5f, .font_weight = FontWeight::SemiBold,
-                    }),
+                    }, dir),
                 });
             }
             case cal::ViewMode::Day: {
                 const cal::Date d = st.selected_date;
-                std::string lbl = std::string(cal::shortWeekdayName(cal::dayOfWeek(d))) + ", " +
-                                  std::string(cal::shortMonthName(d.month)) + " " +
-                                  std::to_string(d.day) + ", " +
-                                  std::to_string(d.year);
+                std::string lbl = cal::i18n::tr("{weekday}, {month} {day}, {year}", {
+                    {"weekday", cal::shortWeekdayName(cal::dayOfWeek(d))},
+                    {"month",   cal::shortMonthName(d.month)},
+                    {"day",     std::to_string(d.day)},
+                    {"year",    std::to_string(d.year)},
+                });
                 return container(ContainerProps{
                     .margin = StyleInsets::only(0.0f, 0.0f, 0.0f, 6.0f),
-                    .child = text(lbl, TextStyle{
+                    .child = makeDirText(lbl, TextStyle{
                         .color = theme.text, .font_size = 14.5f, .font_weight = FontWeight::SemiBold,
-                    }),
+                    }, dir),
                 });
             }
             case cal::ViewMode::Year:
@@ -177,11 +207,13 @@ public:
                             }
                         }
 
+                        const bool rtl = cal::i18n::is_rtl();
+
                         // ── Sovereign CSD Interactive Header ──
-                        auto header_leading = row(RowProps{
+                        auto header_nav_group = row(RowProps{
                             .align_items = Align::Center,
                             .gap = 6.0f,
-                            .children = {
+                            .children = maybeMirror({
                                 container(ContainerProps{
                                     .color = theme.muted_plate,
                                     .border_radius = BorderRadius::circular(11.0f),
@@ -198,38 +230,48 @@ public:
                                         .align_items = Align::Center,
                                         .gap = 2.0f,
                                         .children = {
-                                            makeHeaderPill("<", false, theme, [this]() { cubit_->goPrev(); }, 7.0f),
-                                            makeHeaderPill("Today", false, theme, [this]() { cubit_->goToday(); }, 9.0f),
-                                            makeHeaderPill(">", false, theme, [this]() { cubit_->goNext(); }, 7.0f),
+                                            makeHeaderPill("<", false, theme, [this, rtl]() { rtl ? cubit_->goNext() : cubit_->goPrev(); }, 7.0f),
+                                            makeHeaderPill(cal::i18n::tr("Today"), false, theme, [this]() { cubit_->goToday(); }, 9.0f),
+                                            makeHeaderPill(">", false, theme, [this, rtl]() { rtl ? cubit_->goPrev() : cubit_->goNext(); }, 7.0f),
                                         }
                                     })
                                 }),
                                 buildPeriodLabel(st, theme),
-                            }
+                            }, rtl)
                         });
 
+                        auto header_event_btn = container(ContainerProps{
+                            .color = theme.muted_plate,
+                            .border_radius = BorderRadius::circular(11.0f),
+                            .border = Border(theme.separator, 1.0f),
+                            .padding = StyleInsets::all(2.0f),
+                            .child = makeHeaderPill(cal::i18n::tr("+ Event"), st.show_new_event, theme, [this]() { cubit_->openNewEvent(); }, 10.0f),
+                        });
+
+                        WidgetPtr header_leading  = rtl ? WidgetPtr(header_event_btn) : WidgetPtr(header_nav_group);
+                        WidgetPtr header_trailing = rtl ? WidgetPtr(header_nav_group) : WidgetPtr(header_event_btn);
+
                         constexpr float kSwitcherW = 72.0f * 4.0f + 4.0f;
-                        const float est_leading_w = (st.view_mode == cal::ViewMode::Year) ? 235.0f : 310.0f;
+                        const float est_leading_w = rtl
+                            ? 112.0f
+                            : ((st.view_mode == cal::ViewMode::Year) ? 235.0f : 310.0f);
                         const float center_left_pad = std::max(8.0f, (cur_w * 0.5f) - (kSwitcherW * 0.5f) - est_leading_w);
 
                         auto view_switcher = container(ContainerProps{
                             .margin = StyleInsets::only(0.0f, 0.0f, 0.0f, center_left_pad),
                             .child = std::make_shared<SovereignSegmentedControl>(
-                                std::vector<std::string>{"Day", "Week", "Month", "Year"},
+                                std::vector<std::string>{
+                                    cal::i18n::tr("Day"),
+                                    cal::i18n::tr("Week"),
+                                    cal::i18n::tr("Month"),
+                                    cal::i18n::tr("Year"),
+                                },
                                 static_cast<int>(st.view_mode),
                                 72.0f, 34.0f, theme,
                                 [this](int idx) {
                                     cubit_->setViewMode(static_cast<cal::ViewMode>(std::clamp(idx, 0, 3)));
                                 }
                             ),
-                        });
-
-                        auto header_trailing = container(ContainerProps{
-                            .color = theme.muted_plate,
-                            .border_radius = BorderRadius::circular(11.0f),
-                            .border = Border(theme.separator, 1.0f),
-                            .padding = StyleInsets::all(2.0f),
-                            .child = makeHeaderPill("+ Event", st.show_new_event, theme, [this]() { cubit_->openNewEvent(); }, 10.0f),
                         });
 
                         // ── Responsive Body Split ──
@@ -251,7 +293,7 @@ public:
                             case cal::ViewMode::Year:  active_view = buildYearView(cubit_, st, theme, main_w); break;
                         }
 
-                        std::vector<WidgetPtr> split_children = {
+                        std::vector<WidgetPtr> split_children = maybeMirror({
                             sidebar_vis
                                 ? buildSidebar(cubit_, st, theme, sidebar_w)
                                 : container(ContainerProps{
@@ -259,7 +301,7 @@ public:
                                       .height = StyleValue::percent(100.0f),
                                   }),
                             expanded(active_view),
-                        };
+                        }, rtl);
 
                         auto main_body = container(ContainerProps{
                             .color = Colors::Transparent,
@@ -332,7 +374,7 @@ public:
                             .titlebar_leading = header_leading,
                             .titlebar_title_widget = view_switcher,
                             .titlebar_trailing = header_trailing,
-                            .title = "Calendar",
+                            .title = cal::i18n::tr("Calendar"),
                             .border_radius = theme.window_radius,
                             .background_color = theme.background,
                             .titlebar_style = TitleBarStyle::Sovereign,
